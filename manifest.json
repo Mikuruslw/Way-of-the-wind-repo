@@ -1,0 +1,4808 @@
+{
+  "originalName": "Way-of-the-Wind-test-30-updated (12) (6).html",
+  "createdAt": "2026-12-12T23:02:46.558Z",
+  "assets": [
+    {
+      "id": 1,
+      "placeholder": "__ASSET_001__",
+      "filename": "assets/asset_001.png",
+      "mime": "image/png",
+      "sizeBytes": 41135
+    },
+    {
+      "id": 2,
+      "placeholder": "__ASSET_002__",
+      "filename": "assets/asset_002.png",
+      "mime": "image/png",
+      "sizeBytes": 48618
+    },
+    {
+      "id": 3,
+      "placeholder": "__ASSET_003__",
+      "filename": "assets/asset_003.png",
+      "mime": "image/png",
+      "sizeBytes": 16787
+    },
+    {
+      "id": 4,
+      "placeholder": "__ASSET_004__",
+      "filename": "assets/asset_004.png",
+      "mime": "image/png",
+      "sizeBytes": 374192
+    },
+    {
+      "id": 5,
+      "placeholder": "__ASSET_005__",
+      "filename": "assets/asset_005.png",
+      "mime": "image/png",
+      "sizeBytes": 114891
+    },
+    {
+      "id": 6,
+      "placeholder": "__ASSET_006__",
+      "filename": "assets/asset_006.png",
+      "mime": "image/png",
+      "sizeBytes": 2177
+    },
+    {
+      "id": 7,
+      "placeholder": "__ASSET_007__",
+      "filename": "assets/asset_007.png",
+      "mime": "image/png",
+      "sizeBytes": 2504
+    },
+    {
+      "id": 8,
+      "placeholder": "__ASSET_008__",
+      "filename": "assets/asset_008.png",
+      "mime": "image/png",
+      "sizeBytes": 2901
+    },
+    {
+      "id": 9,
+      "placeholder": "__ASSET_009__",
+      "filename": "assets/asset_009.png",
+      "mime": "image/png",
+      "sizeBytes": 2923
+    },
+    {
+      "id": 10,
+      "placeholder": "__ASSET_010__",
+      "filename": "assets/asset_010.png",
+      "mime": "image/png",
+      "sizeBytes": 6909
+    },
+    {
+      "id": 11,
+      "placeholder": "__ASSET_011__",
+      "filename": "assets/asset_011.png",
+      "mime": "image/png",
+      "sizeBytes": 6774
+    },
+    {
+      "id": 12,
+      "placeholder": "__ASSET_012__",
+      "filename": "assets/012_quest-hyrule-map-img.png",
+      "mime": "image/png",
+      "sizeBytes": 3376
+    },
+    {
+      "id": 13,
+      "placeholder": "__ASSET_013__",
+      "filename": "assets/013_quest-gohma-face-img.png",
+      "mime": "image/png",
+      "sizeBytes": 1755
+    },
+    {
+      "id": 14,
+      "placeholder": "__ASSET_014__",
+      "filename": "assets/asset_014.png",
+      "mime": "image/png",
+      "sizeBytes": 2091
+    },
+    {
+      "id": 15,
+      "placeholder": "__ASSET_015__",
+      "filename": "assets/asset_015.png",
+      "mime": "image/png",
+      "sizeBytes": 1166
+    },
+    {
+      "id": 16,
+      "placeholder": "__ASSET_016__",
+      "filename": "assets/016_skullkid_audio_url.mp3",
+      "mime": "audio/mpeg",
+      "sizeBytes": 258969
+    },
+    {
+      "id": 17,
+      "placeholder": "__ASSET_017__",
+      "filename": "assets/017_lon_lon_bgm_url.mp3",
+      "mime": "audio/mpeg",
+      "sizeBytes": 1736877
+    },
+    {
+      "id": 18,
+      "placeholder": "__ASSET_018__",
+      "filename": "assets/018_hyrule_field_bgm_url.mp3",
+      "mime": "audio/mpeg",
+      "sizeBytes": 3341996
+    },
+    {
+      "id": 19,
+      "placeholder": "__ASSET_019__",
+      "filename": "assets/019_title_bgm_url.mp3",
+      "mime": "audio/mpeg",
+      "sizeBytes": 1928600
+    },
+    {
+      "id": 20,
+      "placeholder": "__ASSET_020__",
+      "filename": "assets/020_kokiri_bgm_url.mp3",
+      "mime": "audio/mpeg",
+      "sizeBytes": 1121314
+    },
+    {
+      "id": 21,
+      "placeholder": "__ASSET_021__",
+      "filename": "assets/021_lost_woods_bgm_url.mp3",
+      "mime": "audio/mpeg",
+      "sizeBytes": 323795
+    },
+    {
+      "id": 22,
+      "placeholder": "__ASSET_022__",
+      "filename": "assets/022_forest_temple_bgm_url.mp3",
+      "mime": "audio/mpeg",
+      "sizeBytes": 820497
+    },
+    {
+      "id": 23,
+      "placeholder": "__ASSET_023__",
+      "filename": "assets/023_gohma_bgm_url.mp3",
+      "mime": "audio/mpeg",
+      "sizeBytes": 451648
+    },
+    {
+      "id": 24,
+      "placeholder": "__ASSET_024__",
+      "filename": "assets/024_menu_bgm_url.mp3",
+      "mime": "audio/mpeg",
+      "sizeBytes": 1166176
+    },
+    {
+      "id": 25,
+      "placeholder": "__ASSET_025__",
+      "filename": "assets/025_tap_open_sfx_url.mp3",
+      "mime": "audio/mpeg",
+      "sizeBytes": 10804
+    },
+    {
+      "id": 26,
+      "placeholder": "__ASSET_026__",
+      "filename": "assets/026_menu_btn_sfx_url.mp3",
+      "mime": "audio/mpeg",
+      "sizeBytes": 12164
+    },
+    {
+      "id": 27,
+      "placeholder": "__ASSET_027__",
+      "filename": "assets/027_menu_back_sfx_url.mp3",
+      "mime": "audio/mpeg",
+      "sizeBytes": 15926
+    },
+    {
+      "id": 28,
+      "placeholder": "__ASSET_028__",
+      "filename": "assets/028_bgsrc.jpg",
+      "mime": "image/jpeg",
+      "sizeBytes": 50409
+    },
+    {
+      "id": 29,
+      "placeholder": "__ASSET_029__",
+      "filename": "assets/029_bgsrc.jpg",
+      "mime": "image/jpeg",
+      "sizeBytes": 588944
+    },
+    {
+      "id": 30,
+      "placeholder": "__ASSET_030__",
+      "filename": "assets/030_bgsrc.jpg",
+      "mime": "image/jpeg",
+      "sizeBytes": 17927
+    },
+    {
+      "id": 31,
+      "placeholder": "__ASSET_031__",
+      "filename": "assets/031_bgsrc.jpg",
+      "mime": "image/jpeg",
+      "sizeBytes": 10271
+    },
+    {
+      "id": 32,
+      "placeholder": "__ASSET_032__",
+      "filename": "assets/032_bgsrc.jpg",
+      "mime": "image/jpeg",
+      "sizeBytes": 20685
+    },
+    {
+      "id": 33,
+      "placeholder": "__ASSET_033__",
+      "filename": "assets/033_bgsrc.jpg",
+      "mime": "image/jpeg",
+      "sizeBytes": 12621
+    },
+    {
+      "id": 34,
+      "placeholder": "__ASSET_034__",
+      "filename": "assets/034_bgsrc.jpg",
+      "mime": "image/jpeg",
+      "sizeBytes": 9988
+    },
+    {
+      "id": 35,
+      "placeholder": "__ASSET_035__",
+      "filename": "assets/035_bgsrc.jpg",
+      "mime": "image/jpeg",
+      "sizeBytes": 101203
+    },
+    {
+      "id": 36,
+      "placeholder": "__ASSET_036__",
+      "filename": "assets/036_bgsrc.jpg",
+      "mime": "image/jpeg",
+      "sizeBytes": 368770
+    },
+    {
+      "id": 37,
+      "placeholder": "__ASSET_037__",
+      "filename": "assets/037_bgsrc.jpg",
+      "mime": "image/jpeg",
+      "sizeBytes": 552535
+    },
+    {
+      "id": 38,
+      "placeholder": "__ASSET_038__",
+      "filename": "assets/038_bgsrc.jpg",
+      "mime": "image/jpeg",
+      "sizeBytes": 129174
+    },
+    {
+      "id": 39,
+      "placeholder": "__ASSET_039__",
+      "filename": "assets/asset_039.jpg",
+      "mime": "image/jpeg",
+      "sizeBytes": 456978
+    },
+    {
+      "id": 40,
+      "placeholder": "__ASSET_040__",
+      "filename": "assets/040_ground_goron_valley.png",
+      "mime": "image/png",
+      "sizeBytes": 3739
+    },
+    {
+      "id": 41,
+      "placeholder": "__ASSET_041__",
+      "filename": "assets/041_bridge_lw_brick.png",
+      "mime": "image/png",
+      "sizeBytes": 12242
+    },
+    {
+      "id": 42,
+      "placeholder": "__ASSET_042__",
+      "filename": "assets/042_bridge_kf_wood.png",
+      "mime": "image/png",
+      "sizeBytes": 12053
+    },
+    {
+      "id": 43,
+      "placeholder": "__ASSET_043__",
+      "filename": "assets/043_bridge_lw_1.png",
+      "mime": "image/png",
+      "sizeBytes": 8320
+    },
+    {
+      "id": 44,
+      "placeholder": "__ASSET_044__",
+      "filename": "assets/044_bridge_lw_5.png",
+      "mime": "image/png",
+      "sizeBytes": 6035
+    },
+    {
+      "id": 45,
+      "placeholder": "__ASSET_045__",
+      "filename": "assets/045_bridge_kf_2.png",
+      "mime": "image/png",
+      "sizeBytes": 5044
+    },
+    {
+      "id": 46,
+      "placeholder": "__ASSET_046__",
+      "filename": "assets/046_bridge_kf_3.png",
+      "mime": "image/png",
+      "sizeBytes": 5023
+    },
+    {
+      "id": 47,
+      "placeholder": "__ASSET_047__",
+      "filename": "assets/047_owl_up.png",
+      "mime": "image/png",
+      "sizeBytes": 5694
+    },
+    {
+      "id": 48,
+      "placeholder": "__ASSET_048__",
+      "filename": "assets/048_owl_down.png",
+      "mime": "image/png",
+      "sizeBytes": 4567
+    },
+    {
+      "id": 49,
+      "placeholder": "__ASSET_049__",
+      "filename": "assets/049_heart_container.png",
+      "mime": "image/png",
+      "sizeBytes": 10578
+    },
+    {
+      "id": 50,
+      "placeholder": "__ASSET_050__",
+      "filename": "assets/050_green_rupee.png",
+      "mime": "image/png",
+      "sizeBytes": 4003
+    },
+    {
+      "id": 51,
+      "placeholder": "__ASSET_051__",
+      "filename": "assets/051_blue_rupee.png",
+      "mime": "image/png",
+      "sizeBytes": 3688
+    },
+    {
+      "id": 52,
+      "placeholder": "__ASSET_052__",
+      "filename": "assets/052_red_rupee.png",
+      "mime": "image/png",
+      "sizeBytes": 3460
+    },
+    {
+      "id": 53,
+      "placeholder": "__ASSET_053__",
+      "filename": "assets/053_silver_rupee.png",
+      "mime": "image/png",
+      "sizeBytes": 3919
+    },
+    {
+      "id": 54,
+      "placeholder": "__ASSET_054__",
+      "filename": "assets/054_gold_rupee.png",
+      "mime": "image/png",
+      "sizeBytes": 3698
+    },
+    {
+      "id": 55,
+      "placeholder": "__ASSET_055__",
+      "filename": "assets/055_obs_pillar.png",
+      "mime": "image/png",
+      "sizeBytes": 14286
+    },
+    {
+      "id": 56,
+      "placeholder": "__ASSET_056__",
+      "filename": "assets/056_obs_pillar_2.png",
+      "mime": "image/png",
+      "sizeBytes": 15415
+    },
+    {
+      "id": 57,
+      "placeholder": "__ASSET_057__",
+      "filename": "assets/057_obs_pillar_3.png",
+      "mime": "image/png",
+      "sizeBytes": 15486
+    },
+    {
+      "id": 58,
+      "placeholder": "__ASSET_058__",
+      "filename": "assets/058_obs_pillar_4.png",
+      "mime": "image/png",
+      "sizeBytes": 15689
+    },
+    {
+      "id": 59,
+      "placeholder": "__ASSET_059__",
+      "filename": "assets/059_owl_mid_down.png",
+      "mime": "image/png",
+      "sizeBytes": 4689
+    },
+    {
+      "id": 60,
+      "placeholder": "__ASSET_060__",
+      "filename": "assets/060_owl_mid_up.png",
+      "mime": "image/png",
+      "sizeBytes": 5890
+    },
+    {
+      "id": 61,
+      "placeholder": "__ASSET_061__",
+      "filename": "assets/061_obs_tree.png",
+      "mime": "image/png",
+      "sizeBytes": 9165
+    },
+    {
+      "id": 62,
+      "placeholder": "__ASSET_062__",
+      "filename": "assets/062_obs_tree_pine.png",
+      "mime": "image/png",
+      "sizeBytes": 4525
+    },
+    {
+      "id": 63,
+      "placeholder": "__ASSET_063__",
+      "filename": "assets/063_obs_tree_twin.png",
+      "mime": "image/png",
+      "sizeBytes": 11271
+    },
+    {
+      "id": 64,
+      "placeholder": "__ASSET_064__",
+      "filename": "assets/064_obs_tree_willow.png",
+      "mime": "image/png",
+      "sizeBytes": 10067
+    },
+    {
+      "id": 65,
+      "placeholder": "__ASSET_065__",
+      "filename": "assets/065_obs_tree_gnarled.png",
+      "mime": "image/png",
+      "sizeBytes": 7551
+    },
+    {
+      "id": 66,
+      "placeholder": "__ASSET_066__",
+      "filename": "assets/066_obs_tree_sapling.png",
+      "mime": "image/png",
+      "sizeBytes": 6182
+    },
+    {
+      "id": 67,
+      "placeholder": "__ASSET_067__",
+      "filename": "assets/067_obs_treehouse.png",
+      "mime": "image/png",
+      "sizeBytes": 7135
+    },
+    {
+      "id": 68,
+      "placeholder": "__ASSET_068__",
+      "filename": "assets/068_obs_treehouse_stilt.png",
+      "mime": "image/png",
+      "sizeBytes": 5409
+    },
+    {
+      "id": 69,
+      "placeholder": "__ASSET_069__",
+      "filename": "assets/069_obs_treehouse_wide.png",
+      "mime": "image/png",
+      "sizeBytes": 10626
+    },
+    {
+      "id": 70,
+      "placeholder": "__ASSET_070__",
+      "filename": "assets/070_obs_massive_branch.png",
+      "mime": "image/png",
+      "sizeBytes": 9253
+    },
+    {
+      "id": 71,
+      "placeholder": "__ASSET_071__",
+      "filename": "assets/071_enemy_keese_f1.png",
+      "mime": "image/png",
+      "sizeBytes": 2679
+    },
+    {
+      "id": 72,
+      "placeholder": "__ASSET_072__",
+      "filename": "assets/072_enemy_keese_f2.png",
+      "mime": "image/png",
+      "sizeBytes": 1893
+    },
+    {
+      "id": 73,
+      "placeholder": "__ASSET_073__",
+      "filename": "assets/073_enemy_keese_f3.png",
+      "mime": "image/png",
+      "sizeBytes": 2956
+    },
+    {
+      "id": 74,
+      "placeholder": "__ASSET_074__",
+      "filename": "assets/074_enemy_keese_f4.png",
+      "mime": "image/png",
+      "sizeBytes": 2911
+    },
+    {
+      "id": 75,
+      "placeholder": "__ASSET_075__",
+      "filename": "assets/075_enemy_guay_f1.png",
+      "mime": "image/png",
+      "sizeBytes": 3034
+    },
+    {
+      "id": 76,
+      "placeholder": "__ASSET_076__",
+      "filename": "assets/076_enemy_guay_f2.png",
+      "mime": "image/png",
+      "sizeBytes": 2117
+    },
+    {
+      "id": 77,
+      "placeholder": "__ASSET_077__",
+      "filename": "assets/077_enemy_guay_f3.png",
+      "mime": "image/png",
+      "sizeBytes": 2993
+    },
+    {
+      "id": 78,
+      "placeholder": "__ASSET_078__",
+      "filename": "assets/078_enemy_guay_f4.png",
+      "mime": "image/png",
+      "sizeBytes": 3146
+    },
+    {
+      "id": 79,
+      "placeholder": "__ASSET_079__",
+      "filename": "assets/079_enemy_peahat_f1.png",
+      "mime": "image/png",
+      "sizeBytes": 3854
+    },
+    {
+      "id": 80,
+      "placeholder": "__ASSET_080__",
+      "filename": "assets/080_enemy_peahat_f2.png",
+      "mime": "image/png",
+      "sizeBytes": 3855
+    },
+    {
+      "id": 81,
+      "placeholder": "__ASSET_081__",
+      "filename": "assets/081_enemy_peahat_f3.png",
+      "mime": "image/png",
+      "sizeBytes": 3622
+    },
+    {
+      "id": 82,
+      "placeholder": "__ASSET_082__",
+      "filename": "assets/082_enemy_peahat_f4.png",
+      "mime": "image/png",
+      "sizeBytes": 3673
+    },
+    {
+      "id": 83,
+      "placeholder": "__ASSET_083__",
+      "filename": "assets/083_ground_forest.png",
+      "mime": "image/png",
+      "sizeBytes": 13370
+    },
+    {
+      "id": 84,
+      "placeholder": "__ASSET_084__",
+      "filename": "assets/084_ground_lost_woods.png",
+      "mime": "image/png",
+      "sizeBytes": 13402
+    },
+    {
+      "id": 85,
+      "placeholder": "__ASSET_085__",
+      "filename": "assets/085_ground_temple.png",
+      "mime": "image/png",
+      "sizeBytes": 17670
+    },
+    {
+      "id": 86,
+      "placeholder": "__ASSET_086__",
+      "filename": "assets/086_ceiling_temple.png",
+      "mime": "image/png",
+      "sizeBytes": 11402
+    },
+    {
+      "id": 87,
+      "placeholder": "__ASSET_087__",
+      "filename": "assets/087_ground_boss.png",
+      "mime": "image/png",
+      "sizeBytes": 11002
+    },
+    {
+      "id": 88,
+      "placeholder": "__ASSET_088__",
+      "filename": "assets/088_boss_spike.png",
+      "mime": "image/png",
+      "sizeBytes": 1076
+    },
+    {
+      "id": 89,
+      "placeholder": "__ASSET_089__",
+      "filename": "assets/089_boss_pillar_1.png",
+      "mime": "image/png",
+      "sizeBytes": 3091
+    },
+    {
+      "id": 90,
+      "placeholder": "__ASSET_090__",
+      "filename": "assets/090_boss_pillar_2.png",
+      "mime": "image/png",
+      "sizeBytes": 3177
+    },
+    {
+      "id": 91,
+      "placeholder": "__ASSET_091__",
+      "filename": "assets/091_boss_pillar_3.png",
+      "mime": "image/png",
+      "sizeBytes": 3105
+    },
+    {
+      "id": 92,
+      "placeholder": "__ASSET_092__",
+      "filename": "assets/092_ceiling_boss.png",
+      "mime": "image/png",
+      "sizeBytes": 11675
+    },
+    {
+      "id": 93,
+      "placeholder": "__ASSET_093__",
+      "filename": "assets/093_enemy_skulltula_f1.png",
+      "mime": "image/png",
+      "sizeBytes": 6886
+    },
+    {
+      "id": 94,
+      "placeholder": "__ASSET_094__",
+      "filename": "assets/094_enemy_skulltula_f2.png",
+      "mime": "image/png",
+      "sizeBytes": 3684
+    },
+    {
+      "id": 95,
+      "placeholder": "__ASSET_095__",
+      "filename": "assets/095_enemy_skulltula_f3.png",
+      "mime": "image/png",
+      "sizeBytes": 3632
+    },
+    {
+      "id": 96,
+      "placeholder": "__ASSET_096__",
+      "filename": "assets/096_enemy_skulltula_f4.png",
+      "mime": "image/png",
+      "sizeBytes": 3592
+    },
+    {
+      "id": 97,
+      "placeholder": "__ASSET_097__",
+      "filename": "assets/097_prop_signpost.png",
+      "mime": "image/png",
+      "sizeBytes": 11665
+    },
+    {
+      "id": 98,
+      "placeholder": "__ASSET_098__",
+      "filename": "assets/098_prop_lantern.png",
+      "mime": "image/png",
+      "sizeBytes": 9189
+    },
+    {
+      "id": 99,
+      "placeholder": "__ASSET_099__",
+      "filename": "assets/099_prop_flowers.png",
+      "mime": "image/png",
+      "sizeBytes": 12475
+    },
+    {
+      "id": 100,
+      "placeholder": "__ASSET_100__",
+      "filename": "assets/100_prop_mushrooms.png",
+      "mime": "image/png",
+      "sizeBytes": 13486
+    },
+    {
+      "id": 101,
+      "placeholder": "__ASSET_101__",
+      "filename": "assets/101_prop_fence.png",
+      "mime": "image/png",
+      "sizeBytes": 9714
+    },
+    {
+      "id": 102,
+      "placeholder": "__ASSET_102__",
+      "filename": "assets/102_prop_shrine.png",
+      "mime": "image/png",
+      "sizeBytes": 16035
+    },
+    {
+      "id": 103,
+      "placeholder": "__ASSET_103__",
+      "filename": "assets/103_obs_lw_hollow.png",
+      "mime": "image/png",
+      "sizeBytes": 35793
+    },
+    {
+      "id": 104,
+      "placeholder": "__ASSET_104__",
+      "filename": "assets/104_obs_lw_willow.png",
+      "mime": "image/png",
+      "sizeBytes": 40462
+    },
+    {
+      "id": 105,
+      "placeholder": "__ASSET_105__",
+      "filename": "assets/105_obs_lw_spirit.png",
+      "mime": "image/png",
+      "sizeBytes": 39874
+    },
+    {
+      "id": 106,
+      "placeholder": "__ASSET_106__",
+      "filename": "assets/106_obs_lw_shroom.png",
+      "mime": "image/png",
+      "sizeBytes": 34013
+    },
+    {
+      "id": 107,
+      "placeholder": "__ASSET_107__",
+      "filename": "assets/107_obs_lw_twisted.png",
+      "mime": "image/png",
+      "sizeBytes": 33237
+    },
+    {
+      "id": 108,
+      "placeholder": "__ASSET_108__",
+      "filename": "assets/108_obs_lw_lantern_tree.png",
+      "mime": "image/png",
+      "sizeBytes": 22236
+    },
+    {
+      "id": 109,
+      "placeholder": "__ASSET_109__",
+      "filename": "assets/109_obs_lw_crystal_pine.png",
+      "mime": "image/png",
+      "sizeBytes": 20969
+    },
+    {
+      "id": 110,
+      "placeholder": "__ASSET_110__",
+      "filename": "assets/110_prop_gossip_stone.png",
+      "mime": "image/png",
+      "sizeBytes": 5483
+    },
+    {
+      "id": 111,
+      "placeholder": "__ASSET_111__",
+      "filename": "assets/111_kokiri_saria_0.png",
+      "mime": "image/png",
+      "sizeBytes": 2276
+    },
+    {
+      "id": 112,
+      "placeholder": "__ASSET_112__",
+      "filename": "assets/112_kokiri_saria_2.png",
+      "mime": "image/png",
+      "sizeBytes": 2187
+    },
+    {
+      "id": 113,
+      "placeholder": "__ASSET_113__",
+      "filename": "assets/113_kokiri_saria_3.png",
+      "mime": "image/png",
+      "sizeBytes": 2159
+    },
+    {
+      "id": 114,
+      "placeholder": "__ASSET_114__",
+      "filename": "assets/114_kokiri_saria_5.png",
+      "mime": "image/png",
+      "sizeBytes": 2121
+    },
+    {
+      "id": 115,
+      "placeholder": "__ASSET_115__",
+      "filename": "assets/115_kokiri_saria_6.png",
+      "mime": "image/png",
+      "sizeBytes": 2180
+    },
+    {
+      "id": 116,
+      "placeholder": "__ASSET_116__",
+      "filename": "assets/116_kokiri_saria_8.png",
+      "mime": "image/png",
+      "sizeBytes": 2182
+    },
+    {
+      "id": 117,
+      "placeholder": "__ASSET_117__",
+      "filename": "assets/117_kokiri_saria_9.png",
+      "mime": "image/png",
+      "sizeBytes": 2157
+    },
+    {
+      "id": 118,
+      "placeholder": "__ASSET_118__",
+      "filename": "assets/118_kokiri_saria_11.png",
+      "mime": "image/png",
+      "sizeBytes": 2238
+    },
+    {
+      "id": 119,
+      "placeholder": "__ASSET_119__",
+      "filename": "assets/119_kokiri_mido_0.png",
+      "mime": "image/png",
+      "sizeBytes": 2226
+    },
+    {
+      "id": 120,
+      "placeholder": "__ASSET_120__",
+      "filename": "assets/120_kokiri_mido_2.png",
+      "mime": "image/png",
+      "sizeBytes": 2303
+    },
+    {
+      "id": 121,
+      "placeholder": "__ASSET_121__",
+      "filename": "assets/121_kokiri_mido_3.png",
+      "mime": "image/png",
+      "sizeBytes": 2107
+    },
+    {
+      "id": 122,
+      "placeholder": "__ASSET_122__",
+      "filename": "assets/122_kokiri_mido_5.png",
+      "mime": "image/png",
+      "sizeBytes": 2263
+    },
+    {
+      "id": 123,
+      "placeholder": "__ASSET_123__",
+      "filename": "assets/123_kokiri_mido_6.png",
+      "mime": "image/png",
+      "sizeBytes": 2239
+    },
+    {
+      "id": 124,
+      "placeholder": "__ASSET_124__",
+      "filename": "assets/124_kokiri_mido_8.png",
+      "mime": "image/png",
+      "sizeBytes": 2235
+    },
+    {
+      "id": 125,
+      "placeholder": "__ASSET_125__",
+      "filename": "assets/125_kokiri_mido_9.png",
+      "mime": "image/png",
+      "sizeBytes": 2238
+    },
+    {
+      "id": 126,
+      "placeholder": "__ASSET_126__",
+      "filename": "assets/126_kokiri_mido_11.png",
+      "mime": "image/png",
+      "sizeBytes": 2228
+    },
+    {
+      "id": 127,
+      "placeholder": "__ASSET_127__",
+      "filename": "assets/127_kokiri_fado_0.png",
+      "mime": "image/png",
+      "sizeBytes": 3231
+    },
+    {
+      "id": 128,
+      "placeholder": "__ASSET_128__",
+      "filename": "assets/128_kokiri_fado_2.png",
+      "mime": "image/png",
+      "sizeBytes": 3259
+    },
+    {
+      "id": 129,
+      "placeholder": "__ASSET_129__",
+      "filename": "assets/129_kokiri_fado_3.png",
+      "mime": "image/png",
+      "sizeBytes": 3159
+    },
+    {
+      "id": 130,
+      "placeholder": "__ASSET_130__",
+      "filename": "assets/130_kokiri_fado_5.png",
+      "mime": "image/png",
+      "sizeBytes": 3315
+    },
+    {
+      "id": 131,
+      "placeholder": "__ASSET_131__",
+      "filename": "assets/131_kokiri_fado_6.png",
+      "mime": "image/png",
+      "sizeBytes": 3306
+    },
+    {
+      "id": 132,
+      "placeholder": "__ASSET_132__",
+      "filename": "assets/132_kokiri_fado_8.png",
+      "mime": "image/png",
+      "sizeBytes": 3328
+    },
+    {
+      "id": 133,
+      "placeholder": "__ASSET_133__",
+      "filename": "assets/133_kokiri_fado_9.png",
+      "mime": "image/png",
+      "sizeBytes": 3197
+    },
+    {
+      "id": 134,
+      "placeholder": "__ASSET_134__",
+      "filename": "assets/134_kokiri_fado_11.png",
+      "mime": "image/png",
+      "sizeBytes": 3168
+    },
+    {
+      "id": 135,
+      "placeholder": "__ASSET_135__",
+      "filename": "assets/135_kokiri_knowitall_0.png",
+      "mime": "image/png",
+      "sizeBytes": 2685
+    },
+    {
+      "id": 136,
+      "placeholder": "__ASSET_136__",
+      "filename": "assets/136_kokiri_knowitall_2.png",
+      "mime": "image/png",
+      "sizeBytes": 2607
+    },
+    {
+      "id": 137,
+      "placeholder": "__ASSET_137__",
+      "filename": "assets/137_kokiri_knowitall_4.png",
+      "mime": "image/png",
+      "sizeBytes": 2595
+    },
+    {
+      "id": 138,
+      "placeholder": "__ASSET_138__",
+      "filename": "assets/138_kokiri_knowitall_8.png",
+      "mime": "image/png",
+      "sizeBytes": 2738
+    },
+    {
+      "id": 139,
+      "placeholder": "__ASSET_139__",
+      "filename": "assets/139_kokiri_knowitall_10.png",
+      "mime": "image/png",
+      "sizeBytes": 2738
+    },
+    {
+      "id": 140,
+      "placeholder": "__ASSET_140__",
+      "filename": "assets/140_kokiri_skullkid_0.png",
+      "mime": "image/png",
+      "sizeBytes": 3940
+    },
+    {
+      "id": 141,
+      "placeholder": "__ASSET_141__",
+      "filename": "assets/141_kokiri_skullkid_1.png",
+      "mime": "image/png",
+      "sizeBytes": 3873
+    },
+    {
+      "id": 142,
+      "placeholder": "__ASSET_142__",
+      "filename": "assets/142_kokiri_skullkid_2.png",
+      "mime": "image/png",
+      "sizeBytes": 3933
+    },
+    {
+      "id": 143,
+      "placeholder": "__ASSET_143__",
+      "filename": "assets/143_kokiri_skullkid_3.png",
+      "mime": "image/png",
+      "sizeBytes": 4021
+    },
+    {
+      "id": 144,
+      "placeholder": "__ASSET_144__",
+      "filename": "assets/144_kokiri_skullkid_4.png",
+      "mime": "image/png",
+      "sizeBytes": 4005
+    },
+    {
+      "id": 145,
+      "placeholder": "__ASSET_145__",
+      "filename": "assets/145_kokiri_skullkid_5.png",
+      "mime": "image/png",
+      "sizeBytes": 4013
+    },
+    {
+      "id": 146,
+      "placeholder": "__ASSET_146__",
+      "filename": "assets/146_kokiri_skullkid_6.png",
+      "mime": "image/png",
+      "sizeBytes": 3871
+    },
+    {
+      "id": 147,
+      "placeholder": "__ASSET_147__",
+      "filename": "assets/147_kokiri_skullkid_7.png",
+      "mime": "image/png",
+      "sizeBytes": 3972
+    },
+    {
+      "id": 148,
+      "placeholder": "__ASSET_148__",
+      "filename": "assets/148_stalfos_right_0.png",
+      "mime": "image/png",
+      "sizeBytes": 3202
+    },
+    {
+      "id": 149,
+      "placeholder": "__ASSET_149__",
+      "filename": "assets/149_stalfos_right_1.png",
+      "mime": "image/png",
+      "sizeBytes": 3199
+    },
+    {
+      "id": 150,
+      "placeholder": "__ASSET_150__",
+      "filename": "assets/150_stalfos_right_2.png",
+      "mime": "image/png",
+      "sizeBytes": 3068
+    },
+    {
+      "id": 151,
+      "placeholder": "__ASSET_151__",
+      "filename": "assets/151_stalfos_right_3.png",
+      "mime": "image/png",
+      "sizeBytes": 3253
+    },
+    {
+      "id": 152,
+      "placeholder": "__ASSET_152__",
+      "filename": "assets/152_stalfos_right_4.png",
+      "mime": "image/png",
+      "sizeBytes": 3172
+    },
+    {
+      "id": 153,
+      "placeholder": "__ASSET_153__",
+      "filename": "assets/153_stalfos_right_5.png",
+      "mime": "image/png",
+      "sizeBytes": 3087
+    },
+    {
+      "id": 154,
+      "placeholder": "__ASSET_154__",
+      "filename": "assets/154_stalfos_right_6.png",
+      "mime": "image/png",
+      "sizeBytes": 3110
+    },
+    {
+      "id": 155,
+      "placeholder": "__ASSET_155__",
+      "filename": "assets/155_stalfos_right_7.png",
+      "mime": "image/png",
+      "sizeBytes": 3210
+    },
+    {
+      "id": 156,
+      "placeholder": "__ASSET_156__",
+      "filename": "assets/156_stalfos_left_0.png",
+      "mime": "image/png",
+      "sizeBytes": 3171
+    },
+    {
+      "id": 157,
+      "placeholder": "__ASSET_157__",
+      "filename": "assets/157_stalfos_left_1.png",
+      "mime": "image/png",
+      "sizeBytes": 3151
+    },
+    {
+      "id": 158,
+      "placeholder": "__ASSET_158__",
+      "filename": "assets/158_stalfos_left_2.png",
+      "mime": "image/png",
+      "sizeBytes": 3100
+    },
+    {
+      "id": 159,
+      "placeholder": "__ASSET_159__",
+      "filename": "assets/159_stalfos_left_3.png",
+      "mime": "image/png",
+      "sizeBytes": 3193
+    },
+    {
+      "id": 160,
+      "placeholder": "__ASSET_160__",
+      "filename": "assets/160_stalfos_left_4.png",
+      "mime": "image/png",
+      "sizeBytes": 3152
+    },
+    {
+      "id": 161,
+      "placeholder": "__ASSET_161__",
+      "filename": "assets/161_stalfos_left_5.png",
+      "mime": "image/png",
+      "sizeBytes": 3027
+    },
+    {
+      "id": 162,
+      "placeholder": "__ASSET_162__",
+      "filename": "assets/162_stalfos_left_6.png",
+      "mime": "image/png",
+      "sizeBytes": 3148
+    },
+    {
+      "id": 163,
+      "placeholder": "__ASSET_163__",
+      "filename": "assets/163_stalfos_left_7.png",
+      "mime": "image/png",
+      "sizeBytes": 3194
+    },
+    {
+      "id": 164,
+      "placeholder": "__ASSET_164__",
+      "filename": "assets/164_stalfos_shoot_right_0.png",
+      "mime": "image/png",
+      "sizeBytes": 3511
+    },
+    {
+      "id": 165,
+      "placeholder": "__ASSET_165__",
+      "filename": "assets/165_stalfos_shoot_right_1.png",
+      "mime": "image/png",
+      "sizeBytes": 3524
+    },
+    {
+      "id": 166,
+      "placeholder": "__ASSET_166__",
+      "filename": "assets/166_stalfos_shoot_right_2.png",
+      "mime": "image/png",
+      "sizeBytes": 3578
+    },
+    {
+      "id": 167,
+      "placeholder": "__ASSET_167__",
+      "filename": "assets/167_stalfos_shoot_right_3.png",
+      "mime": "image/png",
+      "sizeBytes": 3565
+    },
+    {
+      "id": 168,
+      "placeholder": "__ASSET_168__",
+      "filename": "assets/168_stalfos_shoot_left_0.png",
+      "mime": "image/png",
+      "sizeBytes": 3440
+    },
+    {
+      "id": 169,
+      "placeholder": "__ASSET_169__",
+      "filename": "assets/169_stalfos_shoot_left_1.png",
+      "mime": "image/png",
+      "sizeBytes": 3508
+    },
+    {
+      "id": 170,
+      "placeholder": "__ASSET_170__",
+      "filename": "assets/170_stalfos_shoot_left_2.png",
+      "mime": "image/png",
+      "sizeBytes": 3539
+    },
+    {
+      "id": 171,
+      "placeholder": "__ASSET_171__",
+      "filename": "assets/171_stalfos_shoot_left_3.png",
+      "mime": "image/png",
+      "sizeBytes": 3483
+    },
+    {
+      "id": 172,
+      "placeholder": "__ASSET_172__",
+      "filename": "assets/172_enemy_poe_f1.png",
+      "mime": "image/png",
+      "sizeBytes": 5447
+    },
+    {
+      "id": 173,
+      "placeholder": "__ASSET_173__",
+      "filename": "assets/173_enemy_poe_f2.png",
+      "mime": "image/png",
+      "sizeBytes": 5406
+    },
+    {
+      "id": 174,
+      "placeholder": "__ASSET_174__",
+      "filename": "assets/174_enemy_poe_f3.png",
+      "mime": "image/png",
+      "sizeBytes": 5421
+    },
+    {
+      "id": 175,
+      "placeholder": "__ASSET_175__",
+      "filename": "assets/175_enemy_poe_f4.png",
+      "mime": "image/png",
+      "sizeBytes": 5387
+    },
+    {
+      "id": 176,
+      "placeholder": "__ASSET_176__",
+      "filename": "assets/176_enemy_poe_f5.png",
+      "mime": "image/png",
+      "sizeBytes": 5280
+    },
+    {
+      "id": 177,
+      "placeholder": "__ASSET_177__",
+      "filename": "assets/177_enemy_poe_f6.png",
+      "mime": "image/png",
+      "sizeBytes": 5302
+    },
+    {
+      "id": 178,
+      "placeholder": "__ASSET_178__",
+      "filename": "assets/178_enemy_poe_green_f7.png",
+      "mime": "image/png",
+      "sizeBytes": 5362
+    },
+    {
+      "id": 179,
+      "placeholder": "__ASSET_179__",
+      "filename": "assets/179_enemy_poe_green_f8.png",
+      "mime": "image/png",
+      "sizeBytes": 5319
+    },
+    {
+      "id": 180,
+      "placeholder": "__ASSET_180__",
+      "filename": "assets/180_enemy_poe_green_f9.png",
+      "mime": "image/png",
+      "sizeBytes": 5358
+    },
+    {
+      "id": 181,
+      "placeholder": "__ASSET_181__",
+      "filename": "assets/181_enemy_poe_green_f10.png",
+      "mime": "image/png",
+      "sizeBytes": 5343
+    },
+    {
+      "id": 182,
+      "placeholder": "__ASSET_182__",
+      "filename": "assets/182_enemy_poe_green_f11.png",
+      "mime": "image/png",
+      "sizeBytes": 5325
+    },
+    {
+      "id": 183,
+      "placeholder": "__ASSET_183__",
+      "filename": "assets/183_enemy_poe_green_f12.png",
+      "mime": "image/png",
+      "sizeBytes": 5321
+    },
+    {
+      "id": 184,
+      "placeholder": "__ASSET_184__",
+      "filename": "assets/184_enemy_poe_red_f1.png",
+      "mime": "image/png",
+      "sizeBytes": 5458
+    },
+    {
+      "id": 185,
+      "placeholder": "__ASSET_185__",
+      "filename": "assets/185_enemy_poe_red_f2.png",
+      "mime": "image/png",
+      "sizeBytes": 5410
+    },
+    {
+      "id": 186,
+      "placeholder": "__ASSET_186__",
+      "filename": "assets/186_enemy_poe_red_f3.png",
+      "mime": "image/png",
+      "sizeBytes": 5451
+    },
+    {
+      "id": 187,
+      "placeholder": "__ASSET_187__",
+      "filename": "assets/187_enemy_poe_red_f4.png",
+      "mime": "image/png",
+      "sizeBytes": 5393
+    },
+    {
+      "id": 188,
+      "placeholder": "__ASSET_188__",
+      "filename": "assets/188_enemy_poe_red_f5.png",
+      "mime": "image/png",
+      "sizeBytes": 5311
+    },
+    {
+      "id": 189,
+      "placeholder": "__ASSET_189__",
+      "filename": "assets/189_enemy_poe_red_f6.png",
+      "mime": "image/png",
+      "sizeBytes": 5300
+    },
+    {
+      "id": 190,
+      "placeholder": "__ASSET_190__",
+      "filename": "assets/190_enemy_poe_red_f7.png",
+      "mime": "image/png",
+      "sizeBytes": 5385
+    },
+    {
+      "id": 191,
+      "placeholder": "__ASSET_191__",
+      "filename": "assets/191_enemy_poe_red_f8.png",
+      "mime": "image/png",
+      "sizeBytes": 5329
+    },
+    {
+      "id": 192,
+      "placeholder": "__ASSET_192__",
+      "filename": "assets/192_enemy_poe_red_f9.png",
+      "mime": "image/png",
+      "sizeBytes": 5395
+    },
+    {
+      "id": 193,
+      "placeholder": "__ASSET_193__",
+      "filename": "assets/193_enemy_poe_red_f10.png",
+      "mime": "image/png",
+      "sizeBytes": 5350
+    },
+    {
+      "id": 194,
+      "placeholder": "__ASSET_194__",
+      "filename": "assets/194_enemy_poe_red_f11.png",
+      "mime": "image/png",
+      "sizeBytes": 5337
+    },
+    {
+      "id": 195,
+      "placeholder": "__ASSET_195__",
+      "filename": "assets/195_enemy_poe_red_f12.png",
+      "mime": "image/png",
+      "sizeBytes": 5315
+    },
+    {
+      "id": 196,
+      "placeholder": "__ASSET_196__",
+      "filename": "assets/196_enemy_poe_purple_f1.png",
+      "mime": "image/png",
+      "sizeBytes": 5445
+    },
+    {
+      "id": 197,
+      "placeholder": "__ASSET_197__",
+      "filename": "assets/197_enemy_poe_purple_f2.png",
+      "mime": "image/png",
+      "sizeBytes": 5420
+    },
+    {
+      "id": 198,
+      "placeholder": "__ASSET_198__",
+      "filename": "assets/198_enemy_poe_purple_f3.png",
+      "mime": "image/png",
+      "sizeBytes": 5424
+    },
+    {
+      "id": 199,
+      "placeholder": "__ASSET_199__",
+      "filename": "assets/199_enemy_poe_purple_f4.png",
+      "mime": "image/png",
+      "sizeBytes": 5382
+    },
+    {
+      "id": 200,
+      "placeholder": "__ASSET_200__",
+      "filename": "assets/200_enemy_poe_purple_f5.png",
+      "mime": "image/png",
+      "sizeBytes": 5299
+    },
+    {
+      "id": 201,
+      "placeholder": "__ASSET_201__",
+      "filename": "assets/201_enemy_poe_purple_f6.png",
+      "mime": "image/png",
+      "sizeBytes": 5305
+    },
+    {
+      "id": 202,
+      "placeholder": "__ASSET_202__",
+      "filename": "assets/202_enemy_poe_purple_f7.png",
+      "mime": "image/png",
+      "sizeBytes": 5367
+    },
+    {
+      "id": 203,
+      "placeholder": "__ASSET_203__",
+      "filename": "assets/203_enemy_poe_purple_f8.png",
+      "mime": "image/png",
+      "sizeBytes": 5329
+    },
+    {
+      "id": 204,
+      "placeholder": "__ASSET_204__",
+      "filename": "assets/204_enemy_poe_purple_f9.png",
+      "mime": "image/png",
+      "sizeBytes": 5365
+    },
+    {
+      "id": 205,
+      "placeholder": "__ASSET_205__",
+      "filename": "assets/205_enemy_poe_purple_f10.png",
+      "mime": "image/png",
+      "sizeBytes": 5367
+    },
+    {
+      "id": 206,
+      "placeholder": "__ASSET_206__",
+      "filename": "assets/206_enemy_poe_purple_f11.png",
+      "mime": "image/png",
+      "sizeBytes": 5338
+    },
+    {
+      "id": 207,
+      "placeholder": "__ASSET_207__",
+      "filename": "assets/207_enemy_poe_purple_f12.png",
+      "mime": "image/png",
+      "sizeBytes": 5324
+    },
+    {
+      "id": 208,
+      "placeholder": "__ASSET_208__",
+      "filename": "assets/208_enemy_poe_blue_f1.png",
+      "mime": "image/png",
+      "sizeBytes": 5463
+    },
+    {
+      "id": 209,
+      "placeholder": "__ASSET_209__",
+      "filename": "assets/209_enemy_poe_blue_f2.png",
+      "mime": "image/png",
+      "sizeBytes": 5426
+    },
+    {
+      "id": 210,
+      "placeholder": "__ASSET_210__",
+      "filename": "assets/210_enemy_poe_blue_f3.png",
+      "mime": "image/png",
+      "sizeBytes": 5450
+    },
+    {
+      "id": 211,
+      "placeholder": "__ASSET_211__",
+      "filename": "assets/211_enemy_poe_blue_f4.png",
+      "mime": "image/png",
+      "sizeBytes": 5416
+    },
+    {
+      "id": 212,
+      "placeholder": "__ASSET_212__",
+      "filename": "assets/212_enemy_poe_blue_f5.png",
+      "mime": "image/png",
+      "sizeBytes": 5324
+    },
+    {
+      "id": 213,
+      "placeholder": "__ASSET_213__",
+      "filename": "assets/213_enemy_poe_blue_f6.png",
+      "mime": "image/png",
+      "sizeBytes": 5337
+    },
+    {
+      "id": 214,
+      "placeholder": "__ASSET_214__",
+      "filename": "assets/214_enemy_poe_blue_f7.png",
+      "mime": "image/png",
+      "sizeBytes": 5389
+    },
+    {
+      "id": 215,
+      "placeholder": "__ASSET_215__",
+      "filename": "assets/215_enemy_poe_blue_f8.png",
+      "mime": "image/png",
+      "sizeBytes": 5361
+    },
+    {
+      "id": 216,
+      "placeholder": "__ASSET_216__",
+      "filename": "assets/216_enemy_poe_blue_f9.png",
+      "mime": "image/png",
+      "sizeBytes": 5389
+    },
+    {
+      "id": 217,
+      "placeholder": "__ASSET_217__",
+      "filename": "assets/217_enemy_poe_blue_f10.png",
+      "mime": "image/png",
+      "sizeBytes": 5384
+    },
+    {
+      "id": 218,
+      "placeholder": "__ASSET_218__",
+      "filename": "assets/218_enemy_poe_blue_f11.png",
+      "mime": "image/png",
+      "sizeBytes": 5344
+    },
+    {
+      "id": 219,
+      "placeholder": "__ASSET_219__",
+      "filename": "assets/219_enemy_poe_blue_f12.png",
+      "mime": "image/png",
+      "sizeBytes": 5337
+    },
+    {
+      "id": 220,
+      "placeholder": "__ASSET_220__",
+      "filename": "assets/220_enemy_deku_f1.png",
+      "mime": "image/png",
+      "sizeBytes": 6117
+    },
+    {
+      "id": 221,
+      "placeholder": "__ASSET_221__",
+      "filename": "assets/221_enemy_deku_f2.png",
+      "mime": "image/png",
+      "sizeBytes": 6135
+    },
+    {
+      "id": 222,
+      "placeholder": "__ASSET_222__",
+      "filename": "assets/222_enemy_deku_f3.png",
+      "mime": "image/png",
+      "sizeBytes": 6199
+    },
+    {
+      "id": 223,
+      "placeholder": "__ASSET_223__",
+      "filename": "assets/223_enemy_deku_f4.png",
+      "mime": "image/png",
+      "sizeBytes": 6133
+    },
+    {
+      "id": 224,
+      "placeholder": "__ASSET_224__",
+      "filename": "assets/224_enemy_deku_f5.png",
+      "mime": "image/png",
+      "sizeBytes": 5179
+    },
+    {
+      "id": 225,
+      "placeholder": "__ASSET_225__",
+      "filename": "assets/225_enemy_deku_f6.png",
+      "mime": "image/png",
+      "sizeBytes": 6115
+    },
+    {
+      "id": 226,
+      "placeholder": "__ASSET_226__",
+      "filename": "assets/226_enemy_deku_base.png",
+      "mime": "image/png",
+      "sizeBytes": 2688
+    },
+    {
+      "id": 227,
+      "placeholder": "__ASSET_227__",
+      "filename": "assets/227_enemy_deku_head_f1.png",
+      "mime": "image/png",
+      "sizeBytes": 3708
+    },
+    {
+      "id": 228,
+      "placeholder": "__ASSET_228__",
+      "filename": "assets/228_enemy_deku_head_f2.png",
+      "mime": "image/png",
+      "sizeBytes": 3705
+    },
+    {
+      "id": 229,
+      "placeholder": "__ASSET_229__",
+      "filename": "assets/229_enemy_deku_head_f3.png",
+      "mime": "image/png",
+      "sizeBytes": 3786
+    },
+    {
+      "id": 230,
+      "placeholder": "__ASSET_230__",
+      "filename": "assets/230_enemy_deku_head_f4.png",
+      "mime": "image/png",
+      "sizeBytes": 3695
+    },
+    {
+      "id": 231,
+      "placeholder": "__ASSET_231__",
+      "filename": "assets/231_enemy_deku_head_f5.png",
+      "mime": "image/png",
+      "sizeBytes": 2761
+    },
+    {
+      "id": 232,
+      "placeholder": "__ASSET_232__",
+      "filename": "assets/232_enemy_deku_head_f6.png",
+      "mime": "image/png",
+      "sizeBytes": 3789
+    },
+    {
+      "id": 233,
+      "placeholder": "__ASSET_233__",
+      "filename": "assets/233_gohma_death_6.png",
+      "mime": "image/png",
+      "sizeBytes": 4949
+    },
+    {
+      "id": 234,
+      "placeholder": "__ASSET_234__",
+      "filename": "assets/234_gohma_death_7.png",
+      "mime": "image/png",
+      "sizeBytes": 4828
+    },
+    {
+      "id": 235,
+      "placeholder": "__ASSET_235__",
+      "filename": "assets/235_gohma_death_8.png",
+      "mime": "image/png",
+      "sizeBytes": 4785
+    },
+    {
+      "id": 236,
+      "placeholder": "__ASSET_236__",
+      "filename": "assets/236_gohma_death_9.png",
+      "mime": "image/png",
+      "sizeBytes": 4564
+    },
+    {
+      "id": 237,
+      "placeholder": "__ASSET_237__",
+      "filename": "assets/237_gohma_death_10.png",
+      "mime": "image/png",
+      "sizeBytes": 4488
+    },
+    {
+      "id": 238,
+      "placeholder": "__ASSET_238__",
+      "filename": "assets/238_gohma_death_11.png",
+      "mime": "image/png",
+      "sizeBytes": 4544
+    },
+    {
+      "id": 239,
+      "placeholder": "__ASSET_239__",
+      "filename": "assets/239_gohma_death_12.png",
+      "mime": "image/png",
+      "sizeBytes": 4433
+    },
+    {
+      "id": 240,
+      "placeholder": "__ASSET_240__",
+      "filename": "assets/240_gohma_death_5.png",
+      "mime": "image/png",
+      "sizeBytes": 4895
+    },
+    {
+      "id": 241,
+      "placeholder": "__ASSET_241__",
+      "filename": "assets/241_gohma_death_4.png",
+      "mime": "image/png",
+      "sizeBytes": 5025
+    },
+    {
+      "id": 242,
+      "placeholder": "__ASSET_242__",
+      "filename": "assets/242_gohma_death_3.png",
+      "mime": "image/png",
+      "sizeBytes": 5000
+    },
+    {
+      "id": 243,
+      "placeholder": "__ASSET_243__",
+      "filename": "assets/243_gohma_death_2.png",
+      "mime": "image/png",
+      "sizeBytes": 5198
+    },
+    {
+      "id": 244,
+      "placeholder": "__ASSET_244__",
+      "filename": "assets/244_gohma_death_1.png",
+      "mime": "image/png",
+      "sizeBytes": 5357
+    },
+    {
+      "id": 245,
+      "placeholder": "__ASSET_245__",
+      "filename": "assets/245_gohma_spit_6.png",
+      "mime": "image/png",
+      "sizeBytes": 5370
+    },
+    {
+      "id": 246,
+      "placeholder": "__ASSET_246__",
+      "filename": "assets/246_gohma_spit_7.png",
+      "mime": "image/png",
+      "sizeBytes": 5406
+    },
+    {
+      "id": 247,
+      "placeholder": "__ASSET_247__",
+      "filename": "assets/247_gohma_spit_8.png",
+      "mime": "image/png",
+      "sizeBytes": 5471
+    },
+    {
+      "id": 248,
+      "placeholder": "__ASSET_248__",
+      "filename": "assets/248_gohma_spit_9.png",
+      "mime": "image/png",
+      "sizeBytes": 5421
+    },
+    {
+      "id": 249,
+      "placeholder": "__ASSET_249__",
+      "filename": "assets/249_gohma_spit_10.png",
+      "mime": "image/png",
+      "sizeBytes": 5388
+    },
+    {
+      "id": 250,
+      "placeholder": "__ASSET_250__",
+      "filename": "assets/250_gohma_spit_11.png",
+      "mime": "image/png",
+      "sizeBytes": 5353
+    },
+    {
+      "id": 251,
+      "placeholder": "__ASSET_251__",
+      "filename": "assets/251_gohma_spit_12.png",
+      "mime": "image/png",
+      "sizeBytes": 5353
+    },
+    {
+      "id": 252,
+      "placeholder": "__ASSET_252__",
+      "filename": "assets/252_gohma_spit_5.png",
+      "mime": "image/png",
+      "sizeBytes": 5407
+    },
+    {
+      "id": 253,
+      "placeholder": "__ASSET_253__",
+      "filename": "assets/253_gohma_spit_4.png",
+      "mime": "image/png",
+      "sizeBytes": 5445
+    },
+    {
+      "id": 254,
+      "placeholder": "__ASSET_254__",
+      "filename": "assets/254_gohma_spit_3.png",
+      "mime": "image/png",
+      "sizeBytes": 5393
+    },
+    {
+      "id": 255,
+      "placeholder": "__ASSET_255__",
+      "filename": "assets/255_gohma_spit_2.png",
+      "mime": "image/png",
+      "sizeBytes": 5348
+    },
+    {
+      "id": 256,
+      "placeholder": "__ASSET_256__",
+      "filename": "assets/256_gohma_drop_6.png",
+      "mime": "image/png",
+      "sizeBytes": 5533
+    },
+    {
+      "id": 257,
+      "placeholder": "__ASSET_257__",
+      "filename": "assets/257_gohma_drop_8.png",
+      "mime": "image/png",
+      "sizeBytes": 5536
+    },
+    {
+      "id": 258,
+      "placeholder": "__ASSET_258__",
+      "filename": "assets/258_gohma_drop_9.png",
+      "mime": "image/png",
+      "sizeBytes": 5565
+    },
+    {
+      "id": 259,
+      "placeholder": "__ASSET_259__",
+      "filename": "assets/259_gohma_drop_10.png",
+      "mime": "image/png",
+      "sizeBytes": 5588
+    },
+    {
+      "id": 260,
+      "placeholder": "__ASSET_260__",
+      "filename": "assets/260_gohma_drop_11.png",
+      "mime": "image/png",
+      "sizeBytes": 5442
+    },
+    {
+      "id": 261,
+      "placeholder": "__ASSET_261__",
+      "filename": "assets/261_gohma_web_6.png",
+      "mime": "image/png",
+      "sizeBytes": 5278
+    },
+    {
+      "id": 262,
+      "placeholder": "__ASSET_262__",
+      "filename": "assets/262_gohma_web_7.png",
+      "mime": "image/png",
+      "sizeBytes": 5111
+    },
+    {
+      "id": 263,
+      "placeholder": "__ASSET_263__",
+      "filename": "assets/263_gohma_web_8.png",
+      "mime": "image/png",
+      "sizeBytes": 5226
+    },
+    {
+      "id": 264,
+      "placeholder": "__ASSET_264__",
+      "filename": "assets/264_gohma_web_9.png",
+      "mime": "image/png",
+      "sizeBytes": 5264
+    },
+    {
+      "id": 265,
+      "placeholder": "__ASSET_265__",
+      "filename": "assets/265_gohma_web_11.png",
+      "mime": "image/png",
+      "sizeBytes": 5289
+    },
+    {
+      "id": 266,
+      "placeholder": "__ASSET_266__",
+      "filename": "assets/266_gohma_web_12.png",
+      "mime": "image/png",
+      "sizeBytes": 5339
+    },
+    {
+      "id": 267,
+      "placeholder": "__ASSET_267__",
+      "filename": "assets/267_gohma_web_5.png",
+      "mime": "image/png",
+      "sizeBytes": 5276
+    },
+    {
+      "id": 268,
+      "placeholder": "__ASSET_268__",
+      "filename": "assets/268_gohma_web_4.png",
+      "mime": "image/png",
+      "sizeBytes": 5244
+    },
+    {
+      "id": 269,
+      "placeholder": "__ASSET_269__",
+      "filename": "assets/269_gohma_web_3.png",
+      "mime": "image/png",
+      "sizeBytes": 5252
+    },
+    {
+      "id": 270,
+      "placeholder": "__ASSET_270__",
+      "filename": "assets/270_gohma_web_2.png",
+      "mime": "image/png",
+      "sizeBytes": 5361
+    },
+    {
+      "id": 271,
+      "placeholder": "__ASSET_271__",
+      "filename": "assets/271_gohma_web_1.png",
+      "mime": "image/png",
+      "sizeBytes": 5403
+    },
+    {
+      "id": 272,
+      "placeholder": "__ASSET_272__",
+      "filename": "assets/272_gohma_ceil_6.png",
+      "mime": "image/png",
+      "sizeBytes": 5322
+    },
+    {
+      "id": 273,
+      "placeholder": "__ASSET_273__",
+      "filename": "assets/273_gohma_ceil_7.png",
+      "mime": "image/png",
+      "sizeBytes": 5259
+    },
+    {
+      "id": 274,
+      "placeholder": "__ASSET_274__",
+      "filename": "assets/274_gohma_ceil_8.png",
+      "mime": "image/png",
+      "sizeBytes": 5372
+    },
+    {
+      "id": 275,
+      "placeholder": "__ASSET_275__",
+      "filename": "assets/275_gohma_ceil_9.png",
+      "mime": "image/png",
+      "sizeBytes": 5304
+    },
+    {
+      "id": 276,
+      "placeholder": "__ASSET_276__",
+      "filename": "assets/276_gohma_ceil_10.png",
+      "mime": "image/png",
+      "sizeBytes": 5306
+    },
+    {
+      "id": 277,
+      "placeholder": "__ASSET_277__",
+      "filename": "assets/277_gohma_ceil_11.png",
+      "mime": "image/png",
+      "sizeBytes": 5304
+    },
+    {
+      "id": 278,
+      "placeholder": "__ASSET_278__",
+      "filename": "assets/278_gohma_ceil_12.png",
+      "mime": "image/png",
+      "sizeBytes": 5372
+    },
+    {
+      "id": 279,
+      "placeholder": "__ASSET_279__",
+      "filename": "assets/279_gohma_ceil_1.png",
+      "mime": "image/png",
+      "sizeBytes": 5259
+    },
+    {
+      "id": 280,
+      "placeholder": "__ASSET_280__",
+      "filename": "assets/280_gohma_ceil_2.png",
+      "mime": "image/png",
+      "sizeBytes": 5322
+    },
+    {
+      "id": 281,
+      "placeholder": "__ASSET_281__",
+      "filename": "assets/281_gohma_ceil_3.png",
+      "mime": "image/png",
+      "sizeBytes": 5289
+    },
+    {
+      "id": 282,
+      "placeholder": "__ASSET_282__",
+      "filename": "assets/282_gohma_ceil_4.png",
+      "mime": "image/png",
+      "sizeBytes": 5254
+    },
+    {
+      "id": 283,
+      "placeholder": "__ASSET_283__",
+      "filename": "assets/283_gohma_ceil_5.png",
+      "mime": "image/png",
+      "sizeBytes": 5245
+    },
+    {
+      "id": 284,
+      "placeholder": "__ASSET_284__",
+      "filename": "assets/284_web_tri_1.png",
+      "mime": "image/png",
+      "sizeBytes": 5268
+    },
+    {
+      "id": 285,
+      "placeholder": "__ASSET_285__",
+      "filename": "assets/285_web_tri_2.png",
+      "mime": "image/png",
+      "sizeBytes": 6627
+    },
+    {
+      "id": 286,
+      "placeholder": "__ASSET_286__",
+      "filename": "assets/286_web_tri_3.png",
+      "mime": "image/png",
+      "sizeBytes": 9735
+    },
+    {
+      "id": 287,
+      "placeholder": "__ASSET_287__",
+      "filename": "assets/287_web_tri_4.png",
+      "mime": "image/png",
+      "sizeBytes": 5234
+    },
+    {
+      "id": 288,
+      "placeholder": "__ASSET_288__",
+      "filename": "assets/288_web_net_1.png",
+      "mime": "image/png",
+      "sizeBytes": 11648
+    },
+    {
+      "id": 289,
+      "placeholder": "__ASSET_289__",
+      "filename": "assets/289_web_strand_1.png",
+      "mime": "image/png",
+      "sizeBytes": 2339
+    },
+    {
+      "id": 290,
+      "placeholder": "__ASSET_290__",
+      "filename": "assets/290_web_strand_2.png",
+      "mime": "image/png",
+      "sizeBytes": 2320
+    },
+    {
+      "id": 291,
+      "placeholder": "__ASSET_291__",
+      "filename": "assets/291_vine_temple_1.png",
+      "mime": "image/png",
+      "sizeBytes": 2129
+    },
+    {
+      "id": 292,
+      "placeholder": "__ASSET_292__",
+      "filename": "assets/292_vine_temple_2.png",
+      "mime": "image/png",
+      "sizeBytes": 3330
+    },
+    {
+      "id": 293,
+      "placeholder": "__ASSET_293__",
+      "filename": "assets/293_vine_temple_3.png",
+      "mime": "image/png",
+      "sizeBytes": 3432
+    },
+    {
+      "id": 294,
+      "placeholder": "__ASSET_294__",
+      "filename": "assets/294_vine_temple_4.png",
+      "mime": "image/png",
+      "sizeBytes": 2330
+    },
+    {
+      "id": 295,
+      "placeholder": "__ASSET_295__",
+      "filename": "assets/295_vine_temple_5.png",
+      "mime": "image/png",
+      "sizeBytes": 2577
+    },
+    {
+      "id": 296,
+      "placeholder": "__ASSET_296__",
+      "filename": "assets/296_vine_temple_6.png",
+      "mime": "image/png",
+      "sizeBytes": 4142
+    },
+    {
+      "id": 297,
+      "placeholder": "__ASSET_297__",
+      "filename": "assets/297_vine_temple_7.png",
+      "mime": "image/png",
+      "sizeBytes": 4797
+    },
+    {
+      "id": 298,
+      "placeholder": "__ASSET_298__",
+      "filename": "assets/298_vine_temple_8.png",
+      "mime": "image/png",
+      "sizeBytes": 3060
+    },
+    {
+      "id": 299,
+      "placeholder": "__ASSET_299__",
+      "filename": "assets/299_vine_temple_9.png",
+      "mime": "image/png",
+      "sizeBytes": 2856
+    },
+    {
+      "id": 300,
+      "placeholder": "__ASSET_300__",
+      "filename": "assets/300_owl_statue_closed.png",
+      "mime": "image/png",
+      "sizeBytes": 32439
+    },
+    {
+      "id": 301,
+      "placeholder": "__ASSET_301__",
+      "filename": "assets/301_owl_statue_open.png",
+      "mime": "image/png",
+      "sizeBytes": 65906
+    },
+    {
+      "id": 302,
+      "placeholder": "__ASSET_302__",
+      "filename": "assets/302_skullkid_pillar.png",
+      "mime": "image/png",
+      "sizeBytes": 45328
+    },
+    {
+      "id": 303,
+      "placeholder": "__ASSET_303__",
+      "filename": "assets/303_epona_0.png",
+      "mime": "image/png",
+      "sizeBytes": 13680
+    },
+    {
+      "id": 304,
+      "placeholder": "__ASSET_304__",
+      "filename": "assets/304_epona_1.png",
+      "mime": "image/png",
+      "sizeBytes": 12786
+    },
+    {
+      "id": 305,
+      "placeholder": "__ASSET_305__",
+      "filename": "assets/305_epona_2.png",
+      "mime": "image/png",
+      "sizeBytes": 12700
+    },
+    {
+      "id": 306,
+      "placeholder": "__ASSET_306__",
+      "filename": "assets/306_epona_3.png",
+      "mime": "image/png",
+      "sizeBytes": 12751
+    },
+    {
+      "id": 307,
+      "placeholder": "__ASSET_307__",
+      "filename": "assets/307_epona_4.png",
+      "mime": "image/png",
+      "sizeBytes": 12692
+    },
+    {
+      "id": 308,
+      "placeholder": "__ASSET_308__",
+      "filename": "assets/308_epona_5.png",
+      "mime": "image/png",
+      "sizeBytes": 12716
+    },
+    {
+      "id": 309,
+      "placeholder": "__ASSET_309__",
+      "filename": "assets/309_epona_6.png",
+      "mime": "image/png",
+      "sizeBytes": 13658
+    },
+    {
+      "id": 310,
+      "placeholder": "__ASSET_310__",
+      "filename": "assets/310_epona_7.png",
+      "mime": "image/png",
+      "sizeBytes": 13729
+    },
+    {
+      "id": 311,
+      "placeholder": "__ASSET_311__",
+      "filename": "assets/311_epona_8.png",
+      "mime": "image/png",
+      "sizeBytes": 13870
+    },
+    {
+      "id": 312,
+      "placeholder": "__ASSET_312__",
+      "filename": "assets/312_epona_9.png",
+      "mime": "image/png",
+      "sizeBytes": 12966
+    },
+    {
+      "id": 313,
+      "placeholder": "__ASSET_313__",
+      "filename": "assets/313_epona_10.png",
+      "mime": "image/png",
+      "sizeBytes": 13006
+    },
+    {
+      "id": 314,
+      "placeholder": "__ASSET_314__",
+      "filename": "assets/314_epona_11.png",
+      "mime": "image/png",
+      "sizeBytes": 12847
+    },
+    {
+      "id": 315,
+      "placeholder": "__ASSET_315__",
+      "filename": "assets/315_epona_12.png",
+      "mime": "image/png",
+      "sizeBytes": 13028
+    },
+    {
+      "id": 316,
+      "placeholder": "__ASSET_316__",
+      "filename": "assets/316_epona_13.png",
+      "mime": "image/png",
+      "sizeBytes": 13255
+    },
+    {
+      "id": 317,
+      "placeholder": "__ASSET_317__",
+      "filename": "assets/317_epona_14.png",
+      "mime": "image/png",
+      "sizeBytes": 12806
+    },
+    {
+      "id": 318,
+      "placeholder": "__ASSET_318__",
+      "filename": "assets/318_llr_malon_0.png",
+      "mime": "image/png",
+      "sizeBytes": 3157
+    },
+    {
+      "id": 319,
+      "placeholder": "__ASSET_319__",
+      "filename": "assets/319_llr_malon_1.png",
+      "mime": "image/png",
+      "sizeBytes": 2999
+    },
+    {
+      "id": 320,
+      "placeholder": "__ASSET_320__",
+      "filename": "assets/320_llr_malon_2.png",
+      "mime": "image/png",
+      "sizeBytes": 2747
+    },
+    {
+      "id": 321,
+      "placeholder": "__ASSET_321__",
+      "filename": "assets/321_llr_malon_3.png",
+      "mime": "image/png",
+      "sizeBytes": 2671
+    },
+    {
+      "id": 322,
+      "placeholder": "__ASSET_322__",
+      "filename": "assets/322_llr_malon_4.png",
+      "mime": "image/png",
+      "sizeBytes": 2753
+    },
+    {
+      "id": 323,
+      "placeholder": "__ASSET_323__",
+      "filename": "assets/323_llr_malon_5.png",
+      "mime": "image/png",
+      "sizeBytes": 2967
+    },
+    {
+      "id": 324,
+      "placeholder": "__ASSET_324__",
+      "filename": "assets/324_llr_malon_6.png",
+      "mime": "image/png",
+      "sizeBytes": 3139
+    },
+    {
+      "id": 325,
+      "placeholder": "__ASSET_325__",
+      "filename": "assets/325_llr_malon_7.png",
+      "mime": "image/png",
+      "sizeBytes": 2759
+    },
+    {
+      "id": 326,
+      "placeholder": "__ASSET_326__",
+      "filename": "assets/326_llr_malon_8.png",
+      "mime": "image/png",
+      "sizeBytes": 2487
+    },
+    {
+      "id": 327,
+      "placeholder": "__ASSET_327__",
+      "filename": "assets/327_llr_malon_9.png",
+      "mime": "image/png",
+      "sizeBytes": 2423
+    },
+    {
+      "id": 328,
+      "placeholder": "__ASSET_328__",
+      "filename": "assets/328_llr_malon_10.png",
+      "mime": "image/png",
+      "sizeBytes": 2445
+    },
+    {
+      "id": 329,
+      "placeholder": "__ASSET_329__",
+      "filename": "assets/329_llr_malon_11.png",
+      "mime": "image/png",
+      "sizeBytes": 2636
+    },
+    {
+      "id": 330,
+      "placeholder": "__ASSET_330__",
+      "filename": "assets/330_llr_malon_12.png",
+      "mime": "image/png",
+      "sizeBytes": 2896
+    },
+    {
+      "id": 331,
+      "placeholder": "__ASSET_331__",
+      "filename": "assets/331_llr_malon_13.png",
+      "mime": "image/png",
+      "sizeBytes": 2601
+    },
+    {
+      "id": 332,
+      "placeholder": "__ASSET_332__",
+      "filename": "assets/332_llr_malon_14.png",
+      "mime": "image/png",
+      "sizeBytes": 2410
+    },
+    {
+      "id": 333,
+      "placeholder": "__ASSET_333__",
+      "filename": "assets/333_llr_malon_15.png",
+      "mime": "image/png",
+      "sizeBytes": 2444
+    },
+    {
+      "id": 334,
+      "placeholder": "__ASSET_334__",
+      "filename": "assets/334_llr_malon_16.png",
+      "mime": "image/png",
+      "sizeBytes": 2469
+    },
+    {
+      "id": 335,
+      "placeholder": "__ASSET_335__",
+      "filename": "assets/335_llr_malon_17.png",
+      "mime": "image/png",
+      "sizeBytes": 2632
+    },
+    {
+      "id": 336,
+      "placeholder": "__ASSET_336__",
+      "filename": "assets/336_llr_malon_18.png",
+      "mime": "image/png",
+      "sizeBytes": 2875
+    },
+    {
+      "id": 337,
+      "placeholder": "__ASSET_337__",
+      "filename": "assets/337_llr_malon_19.png",
+      "mime": "image/png",
+      "sizeBytes": 2768
+    },
+    {
+      "id": 338,
+      "placeholder": "__ASSET_338__",
+      "filename": "assets/338_llr_malon_20.png",
+      "mime": "image/png",
+      "sizeBytes": 2496
+    },
+    {
+      "id": 339,
+      "placeholder": "__ASSET_339__",
+      "filename": "assets/339_llr_malon_21.png",
+      "mime": "image/png",
+      "sizeBytes": 2586
+    },
+    {
+      "id": 340,
+      "placeholder": "__ASSET_340__",
+      "filename": "assets/340_llr_malon_22.png",
+      "mime": "image/png",
+      "sizeBytes": 2552
+    },
+    {
+      "id": 341,
+      "placeholder": "__ASSET_341__",
+      "filename": "assets/341_llr_malon_23.png",
+      "mime": "image/png",
+      "sizeBytes": 2796
+    },
+    {
+      "id": 342,
+      "placeholder": "__ASSET_342__",
+      "filename": "assets/342_llr_malon_24.png",
+      "mime": "image/png",
+      "sizeBytes": 2925
+    },
+    {
+      "id": 343,
+      "placeholder": "__ASSET_343__",
+      "filename": "assets/343_llr_malon_25.png",
+      "mime": "image/png",
+      "sizeBytes": 2556
+    },
+    {
+      "id": 344,
+      "placeholder": "__ASSET_344__",
+      "filename": "assets/344_llr_malon_26.png",
+      "mime": "image/png",
+      "sizeBytes": 2279
+    },
+    {
+      "id": 345,
+      "placeholder": "__ASSET_345__",
+      "filename": "assets/345_llr_malon_27.png",
+      "mime": "image/png",
+      "sizeBytes": 2318
+    },
+    {
+      "id": 346,
+      "placeholder": "__ASSET_346__",
+      "filename": "assets/346_llr_malon_28.png",
+      "mime": "image/png",
+      "sizeBytes": 2460
+    },
+    {
+      "id": 347,
+      "placeholder": "__ASSET_347__",
+      "filename": "assets/347_llr_malon_29.png",
+      "mime": "image/png",
+      "sizeBytes": 2671
+    },
+    {
+      "id": 348,
+      "placeholder": "__ASSET_348__",
+      "filename": "assets/348_llr_malon_30.png",
+      "mime": "image/png",
+      "sizeBytes": 3034
+    },
+    {
+      "id": 349,
+      "placeholder": "__ASSET_349__",
+      "filename": "assets/349_llr_malon_31.png",
+      "mime": "image/png",
+      "sizeBytes": 2786
+    },
+    {
+      "id": 350,
+      "placeholder": "__ASSET_350__",
+      "filename": "assets/350_llr_malon_32.png",
+      "mime": "image/png",
+      "sizeBytes": 2561
+    },
+    {
+      "id": 351,
+      "placeholder": "__ASSET_351__",
+      "filename": "assets/351_llr_malon_33.png",
+      "mime": "image/png",
+      "sizeBytes": 2452
+    },
+    {
+      "id": 352,
+      "placeholder": "__ASSET_352__",
+      "filename": "assets/352_llr_malon_34.png",
+      "mime": "image/png",
+      "sizeBytes": 2379
+    },
+    {
+      "id": 353,
+      "placeholder": "__ASSET_353__",
+      "filename": "assets/353_llr_malon_35.png",
+      "mime": "image/png",
+      "sizeBytes": 2552
+    },
+    {
+      "id": 354,
+      "placeholder": "__ASSET_354__",
+      "filename": "assets/354_llr_malon_36.png",
+      "mime": "image/png",
+      "sizeBytes": 2949
+    },
+    {
+      "id": 355,
+      "placeholder": "__ASSET_355__",
+      "filename": "assets/355_llr_malon_37.png",
+      "mime": "image/png",
+      "sizeBytes": 2588
+    },
+    {
+      "id": 356,
+      "placeholder": "__ASSET_356__",
+      "filename": "assets/356_llr_malon_38.png",
+      "mime": "image/png",
+      "sizeBytes": 2419
+    },
+    {
+      "id": 357,
+      "placeholder": "__ASSET_357__",
+      "filename": "assets/357_llr_malon_39.png",
+      "mime": "image/png",
+      "sizeBytes": 2385
+    },
+    {
+      "id": 358,
+      "placeholder": "__ASSET_358__",
+      "filename": "assets/358_llr_malon_40.png",
+      "mime": "image/png",
+      "sizeBytes": 2414
+    },
+    {
+      "id": 359,
+      "placeholder": "__ASSET_359__",
+      "filename": "assets/359_llr_malon_41.png",
+      "mime": "image/png",
+      "sizeBytes": 2591
+    },
+    {
+      "id": 360,
+      "placeholder": "__ASSET_360__",
+      "filename": "assets/360_llr_malon_42.png",
+      "mime": "image/png",
+      "sizeBytes": 2948
+    },
+    {
+      "id": 361,
+      "placeholder": "__ASSET_361__",
+      "filename": "assets/361_llr_malon_43.png",
+      "mime": "image/png",
+      "sizeBytes": 2594
+    },
+    {
+      "id": 362,
+      "placeholder": "__ASSET_362__",
+      "filename": "assets/362_llr_malon_44.png",
+      "mime": "image/png",
+      "sizeBytes": 2390
+    },
+    {
+      "id": 363,
+      "placeholder": "__ASSET_363__",
+      "filename": "assets/363_llr_malon_45.png",
+      "mime": "image/png",
+      "sizeBytes": 2353
+    },
+    {
+      "id": 364,
+      "placeholder": "__ASSET_364__",
+      "filename": "assets/364_llr_malon_46.png",
+      "mime": "image/png",
+      "sizeBytes": 2612
+    },
+    {
+      "id": 365,
+      "placeholder": "__ASSET_365__",
+      "filename": "assets/365_llr_malon_47.png",
+      "mime": "image/png",
+      "sizeBytes": 2732
+    },
+    {
+      "id": 366,
+      "placeholder": "__ASSET_366__",
+      "filename": "assets/366_llr_malon_48.png",
+      "mime": "image/png",
+      "sizeBytes": 3128
+    },
+    {
+      "id": 367,
+      "placeholder": "__ASSET_367__",
+      "filename": "assets/367_llr_malon_49.png",
+      "mime": "image/png",
+      "sizeBytes": 2737
+    },
+    {
+      "id": 368,
+      "placeholder": "__ASSET_368__",
+      "filename": "assets/368_llr_malon_50.png",
+      "mime": "image/png",
+      "sizeBytes": 2548
+    },
+    {
+      "id": 369,
+      "placeholder": "__ASSET_369__",
+      "filename": "assets/369_llr_malon_51.png",
+      "mime": "image/png",
+      "sizeBytes": 2543
+    },
+    {
+      "id": 370,
+      "placeholder": "__ASSET_370__",
+      "filename": "assets/370_llr_malon_52.png",
+      "mime": "image/png",
+      "sizeBytes": 2610
+    },
+    {
+      "id": 371,
+      "placeholder": "__ASSET_371__",
+      "filename": "assets/371_llr_malon_53.png",
+      "mime": "image/png",
+      "sizeBytes": 2778
+    },
+    {
+      "id": 372,
+      "placeholder": "__ASSET_372__",
+      "filename": "assets/372_llr_malon_54.png",
+      "mime": "image/png",
+      "sizeBytes": 3178
+    },
+    {
+      "id": 373,
+      "placeholder": "__ASSET_373__",
+      "filename": "assets/373_llr_malon_55.png",
+      "mime": "image/png",
+      "sizeBytes": 2951
+    },
+    {
+      "id": 374,
+      "placeholder": "__ASSET_374__",
+      "filename": "assets/374_llr_malon_56.png",
+      "mime": "image/png",
+      "sizeBytes": 2697
+    },
+    {
+      "id": 375,
+      "placeholder": "__ASSET_375__",
+      "filename": "assets/375_llr_malon_57.png",
+      "mime": "image/png",
+      "sizeBytes": 2642
+    },
+    {
+      "id": 376,
+      "placeholder": "__ASSET_376__",
+      "filename": "assets/376_llr_malon_58.png",
+      "mime": "image/png",
+      "sizeBytes": 2806
+    },
+    {
+      "id": 377,
+      "placeholder": "__ASSET_377__",
+      "filename": "assets/377_llr_malon_59.png",
+      "mime": "image/png",
+      "sizeBytes": 2881
+    },
+    {
+      "id": 378,
+      "placeholder": "__ASSET_378__",
+      "filename": "assets/378_llr_malon_60.png",
+      "mime": "image/png",
+      "sizeBytes": 3173
+    },
+    {
+      "id": 379,
+      "placeholder": "__ASSET_379__",
+      "filename": "assets/379_llr_malon_61.png",
+      "mime": "image/png",
+      "sizeBytes": 2886
+    },
+    {
+      "id": 380,
+      "placeholder": "__ASSET_380__",
+      "filename": "assets/380_llr_malon_62.png",
+      "mime": "image/png",
+      "sizeBytes": 2706
+    },
+    {
+      "id": 381,
+      "placeholder": "__ASSET_381__",
+      "filename": "assets/381_llr_malon_63.png",
+      "mime": "image/png",
+      "sizeBytes": 2707
+    },
+    {
+      "id": 382,
+      "placeholder": "__ASSET_382__",
+      "filename": "assets/382_llr_malon_64.png",
+      "mime": "image/png",
+      "sizeBytes": 2790
+    },
+    {
+      "id": 383,
+      "placeholder": "__ASSET_383__",
+      "filename": "assets/383_llr_malon_65.png",
+      "mime": "image/png",
+      "sizeBytes": 2977
+    },
+    {
+      "id": 384,
+      "placeholder": "__ASSET_384__",
+      "filename": "assets/384_llr_malon_66.png",
+      "mime": "image/png",
+      "sizeBytes": 3154
+    },
+    {
+      "id": 385,
+      "placeholder": "__ASSET_385__",
+      "filename": "assets/385_llr_malon_67.png",
+      "mime": "image/png",
+      "sizeBytes": 2854
+    },
+    {
+      "id": 386,
+      "placeholder": "__ASSET_386__",
+      "filename": "assets/386_llr_malon_68.png",
+      "mime": "image/png",
+      "sizeBytes": 2604
+    },
+    {
+      "id": 387,
+      "placeholder": "__ASSET_387__",
+      "filename": "assets/387_llr_malon_69.png",
+      "mime": "image/png",
+      "sizeBytes": 2598
+    },
+    {
+      "id": 388,
+      "placeholder": "__ASSET_388__",
+      "filename": "assets/388_llr_malon_70.png",
+      "mime": "image/png",
+      "sizeBytes": 2589
+    },
+    {
+      "id": 389,
+      "placeholder": "__ASSET_389__",
+      "filename": "assets/389_llr_malon_71.png",
+      "mime": "image/png",
+      "sizeBytes": 2903
+    },
+    {
+      "id": 390,
+      "placeholder": "__ASSET_390__",
+      "filename": "assets/390_llr_horse_0.png",
+      "mime": "image/png",
+      "sizeBytes": 3184
+    },
+    {
+      "id": 391,
+      "placeholder": "__ASSET_391__",
+      "filename": "assets/391_llr_horse_1.png",
+      "mime": "image/png",
+      "sizeBytes": 3170
+    },
+    {
+      "id": 392,
+      "placeholder": "__ASSET_392__",
+      "filename": "assets/392_llr_horse_2.png",
+      "mime": "image/png",
+      "sizeBytes": 3196
+    },
+    {
+      "id": 393,
+      "placeholder": "__ASSET_393__",
+      "filename": "assets/393_llr_horse_3.png",
+      "mime": "image/png",
+      "sizeBytes": 3163
+    },
+    {
+      "id": 394,
+      "placeholder": "__ASSET_394__",
+      "filename": "assets/394_llr_horse_4.png",
+      "mime": "image/png",
+      "sizeBytes": 3081
+    },
+    {
+      "id": 395,
+      "placeholder": "__ASSET_395__",
+      "filename": "assets/395_llr_horse_5.png",
+      "mime": "image/png",
+      "sizeBytes": 3276
+    },
+    {
+      "id": 396,
+      "placeholder": "__ASSET_396__",
+      "filename": "assets/396_llr_horse_6.png",
+      "mime": "image/png",
+      "sizeBytes": 3145
+    },
+    {
+      "id": 397,
+      "placeholder": "__ASSET_397__",
+      "filename": "assets/397_llr_horse_7.png",
+      "mime": "image/png",
+      "sizeBytes": 3191
+    },
+    {
+      "id": 398,
+      "placeholder": "__ASSET_398__",
+      "filename": "assets/398_llr_horse_8.png",
+      "mime": "image/png",
+      "sizeBytes": 3223
+    },
+    {
+      "id": 399,
+      "placeholder": "__ASSET_399__",
+      "filename": "assets/399_llr_horse_9.png",
+      "mime": "image/png",
+      "sizeBytes": 3197
+    },
+    {
+      "id": 400,
+      "placeholder": "__ASSET_400__",
+      "filename": "assets/400_llr_horse_10.png",
+      "mime": "image/png",
+      "sizeBytes": 3191
+    },
+    {
+      "id": 401,
+      "placeholder": "__ASSET_401__",
+      "filename": "assets/401_llr_horse_11.png",
+      "mime": "image/png",
+      "sizeBytes": 3179
+    },
+    {
+      "id": 402,
+      "placeholder": "__ASSET_402__",
+      "filename": "assets/402_llr_horse_12.png",
+      "mime": "image/png",
+      "sizeBytes": 3126
+    },
+    {
+      "id": 403,
+      "placeholder": "__ASSET_403__",
+      "filename": "assets/403_llr_horse_13.png",
+      "mime": "image/png",
+      "sizeBytes": 3202
+    },
+    {
+      "id": 404,
+      "placeholder": "__ASSET_404__",
+      "filename": "assets/404_llr_horse_v1_0.png",
+      "mime": "image/png",
+      "sizeBytes": 3345
+    },
+    {
+      "id": 405,
+      "placeholder": "__ASSET_405__",
+      "filename": "assets/405_llr_horse_v1_1.png",
+      "mime": "image/png",
+      "sizeBytes": 3304
+    },
+    {
+      "id": 406,
+      "placeholder": "__ASSET_406__",
+      "filename": "assets/406_llr_horse_v1_2.png",
+      "mime": "image/png",
+      "sizeBytes": 3329
+    },
+    {
+      "id": 407,
+      "placeholder": "__ASSET_407__",
+      "filename": "assets/407_llr_horse_v1_3.png",
+      "mime": "image/png",
+      "sizeBytes": 3293
+    },
+    {
+      "id": 408,
+      "placeholder": "__ASSET_408__",
+      "filename": "assets/408_llr_horse_v1_4.png",
+      "mime": "image/png",
+      "sizeBytes": 3233
+    },
+    {
+      "id": 409,
+      "placeholder": "__ASSET_409__",
+      "filename": "assets/409_llr_horse_v1_5.png",
+      "mime": "image/png",
+      "sizeBytes": 3341
+    },
+    {
+      "id": 410,
+      "placeholder": "__ASSET_410__",
+      "filename": "assets/410_llr_horse_v1_6.png",
+      "mime": "image/png",
+      "sizeBytes": 3391
+    },
+    {
+      "id": 411,
+      "placeholder": "__ASSET_411__",
+      "filename": "assets/411_llr_horse_v1_7.png",
+      "mime": "image/png",
+      "sizeBytes": 3341
+    },
+    {
+      "id": 412,
+      "placeholder": "__ASSET_412__",
+      "filename": "assets/412_llr_horse_v1_8.png",
+      "mime": "image/png",
+      "sizeBytes": 3258
+    },
+    {
+      "id": 413,
+      "placeholder": "__ASSET_413__",
+      "filename": "assets/413_llr_horse_v1_9.png",
+      "mime": "image/png",
+      "sizeBytes": 3284
+    },
+    {
+      "id": 414,
+      "placeholder": "__ASSET_414__",
+      "filename": "assets/414_llr_horse_v1_10.png",
+      "mime": "image/png",
+      "sizeBytes": 3242
+    },
+    {
+      "id": 415,
+      "placeholder": "__ASSET_415__",
+      "filename": "assets/415_llr_horse_v1_11.png",
+      "mime": "image/png",
+      "sizeBytes": 3323
+    },
+    {
+      "id": 416,
+      "placeholder": "__ASSET_416__",
+      "filename": "assets/416_llr_horse_v1_12.png",
+      "mime": "image/png",
+      "sizeBytes": 3328
+    },
+    {
+      "id": 417,
+      "placeholder": "__ASSET_417__",
+      "filename": "assets/417_llr_horse_v1_13.png",
+      "mime": "image/png",
+      "sizeBytes": 3328
+    },
+    {
+      "id": 418,
+      "placeholder": "__ASSET_418__",
+      "filename": "assets/418_llr_horse_v2_0.png",
+      "mime": "image/png",
+      "sizeBytes": 3053
+    },
+    {
+      "id": 419,
+      "placeholder": "__ASSET_419__",
+      "filename": "assets/419_llr_horse_v2_1.png",
+      "mime": "image/png",
+      "sizeBytes": 3065
+    },
+    {
+      "id": 420,
+      "placeholder": "__ASSET_420__",
+      "filename": "assets/420_llr_horse_v2_2.png",
+      "mime": "image/png",
+      "sizeBytes": 3071
+    },
+    {
+      "id": 421,
+      "placeholder": "__ASSET_421__",
+      "filename": "assets/421_llr_horse_v2_3.png",
+      "mime": "image/png",
+      "sizeBytes": 2977
+    },
+    {
+      "id": 422,
+      "placeholder": "__ASSET_422__",
+      "filename": "assets/422_llr_horse_v2_4.png",
+      "mime": "image/png",
+      "sizeBytes": 2949
+    },
+    {
+      "id": 423,
+      "placeholder": "__ASSET_423__",
+      "filename": "assets/423_llr_horse_v2_5.png",
+      "mime": "image/png",
+      "sizeBytes": 3002
+    },
+    {
+      "id": 424,
+      "placeholder": "__ASSET_424__",
+      "filename": "assets/424_llr_horse_v2_6.png",
+      "mime": "image/png",
+      "sizeBytes": 3026
+    },
+    {
+      "id": 425,
+      "placeholder": "__ASSET_425__",
+      "filename": "assets/425_llr_horse_v2_7.png",
+      "mime": "image/png",
+      "sizeBytes": 3058
+    },
+    {
+      "id": 426,
+      "placeholder": "__ASSET_426__",
+      "filename": "assets/426_llr_horse_v2_8.png",
+      "mime": "image/png",
+      "sizeBytes": 3063
+    },
+    {
+      "id": 427,
+      "placeholder": "__ASSET_427__",
+      "filename": "assets/427_llr_horse_v2_9.png",
+      "mime": "image/png",
+      "sizeBytes": 3055
+    },
+    {
+      "id": 428,
+      "placeholder": "__ASSET_428__",
+      "filename": "assets/428_llr_horse_v2_10.png",
+      "mime": "image/png",
+      "sizeBytes": 3066
+    },
+    {
+      "id": 429,
+      "placeholder": "__ASSET_429__",
+      "filename": "assets/429_llr_horse_v2_11.png",
+      "mime": "image/png",
+      "sizeBytes": 3042
+    },
+    {
+      "id": 430,
+      "placeholder": "__ASSET_430__",
+      "filename": "assets/430_llr_horse_v2_12.png",
+      "mime": "image/png",
+      "sizeBytes": 3019
+    },
+    {
+      "id": 431,
+      "placeholder": "__ASSET_431__",
+      "filename": "assets/431_llr_horse_v2_13.png",
+      "mime": "image/png",
+      "sizeBytes": 2966
+    },
+    {
+      "id": 432,
+      "placeholder": "__ASSET_432__",
+      "filename": "assets/432_llr_horse_v3_0.png",
+      "mime": "image/png",
+      "sizeBytes": 2497
+    },
+    {
+      "id": 433,
+      "placeholder": "__ASSET_433__",
+      "filename": "assets/433_llr_horse_v3_1.png",
+      "mime": "image/png",
+      "sizeBytes": 2455
+    },
+    {
+      "id": 434,
+      "placeholder": "__ASSET_434__",
+      "filename": "assets/434_llr_horse_v3_2.png",
+      "mime": "image/png",
+      "sizeBytes": 2424
+    },
+    {
+      "id": 435,
+      "placeholder": "__ASSET_435__",
+      "filename": "assets/435_llr_horse_v3_3.png",
+      "mime": "image/png",
+      "sizeBytes": 2384
+    },
+    {
+      "id": 436,
+      "placeholder": "__ASSET_436__",
+      "filename": "assets/436_llr_horse_v3_4.png",
+      "mime": "image/png",
+      "sizeBytes": 2371
+    },
+    {
+      "id": 437,
+      "placeholder": "__ASSET_437__",
+      "filename": "assets/437_llr_horse_v3_5.png",
+      "mime": "image/png",
+      "sizeBytes": 2414
+    },
+    {
+      "id": 438,
+      "placeholder": "__ASSET_438__",
+      "filename": "assets/438_llr_horse_v3_6.png",
+      "mime": "image/png",
+      "sizeBytes": 2404
+    },
+    {
+      "id": 439,
+      "placeholder": "__ASSET_439__",
+      "filename": "assets/439_llr_horse_v3_7.png",
+      "mime": "image/png",
+      "sizeBytes": 2408
+    },
+    {
+      "id": 440,
+      "placeholder": "__ASSET_440__",
+      "filename": "assets/440_llr_horse_v3_8.png",
+      "mime": "image/png",
+      "sizeBytes": 2403
+    },
+    {
+      "id": 441,
+      "placeholder": "__ASSET_441__",
+      "filename": "assets/441_llr_horse_v3_9.png",
+      "mime": "image/png",
+      "sizeBytes": 2416
+    },
+    {
+      "id": 442,
+      "placeholder": "__ASSET_442__",
+      "filename": "assets/442_llr_horse_v3_10.png",
+      "mime": "image/png",
+      "sizeBytes": 2434
+    },
+    {
+      "id": 443,
+      "placeholder": "__ASSET_443__",
+      "filename": "assets/443_llr_horse_v3_11.png",
+      "mime": "image/png",
+      "sizeBytes": 2385
+    },
+    {
+      "id": 444,
+      "placeholder": "__ASSET_444__",
+      "filename": "assets/444_llr_horse_v3_12.png",
+      "mime": "image/png",
+      "sizeBytes": 2362
+    },
+    {
+      "id": 445,
+      "placeholder": "__ASSET_445__",
+      "filename": "assets/445_llr_horse_v3_13.png",
+      "mime": "image/png",
+      "sizeBytes": 2368
+    },
+    {
+      "id": 446,
+      "placeholder": "__ASSET_446__",
+      "filename": "assets/446_llr_horse_v4_0.png",
+      "mime": "image/png",
+      "sizeBytes": 2730
+    },
+    {
+      "id": 447,
+      "placeholder": "__ASSET_447__",
+      "filename": "assets/447_llr_horse_v4_1.png",
+      "mime": "image/png",
+      "sizeBytes": 2712
+    },
+    {
+      "id": 448,
+      "placeholder": "__ASSET_448__",
+      "filename": "assets/448_llr_horse_v4_2.png",
+      "mime": "image/png",
+      "sizeBytes": 2691
+    },
+    {
+      "id": 449,
+      "placeholder": "__ASSET_449__",
+      "filename": "assets/449_llr_horse_v4_3.png",
+      "mime": "image/png",
+      "sizeBytes": 2621
+    },
+    {
+      "id": 450,
+      "placeholder": "__ASSET_450__",
+      "filename": "assets/450_llr_horse_v4_4.png",
+      "mime": "image/png",
+      "sizeBytes": 2576
+    },
+    {
+      "id": 451,
+      "placeholder": "__ASSET_451__",
+      "filename": "assets/451_llr_horse_v4_5.png",
+      "mime": "image/png",
+      "sizeBytes": 2636
+    },
+    {
+      "id": 452,
+      "placeholder": "__ASSET_452__",
+      "filename": "assets/452_llr_horse_v4_6.png",
+      "mime": "image/png",
+      "sizeBytes": 2672
+    },
+    {
+      "id": 453,
+      "placeholder": "__ASSET_453__",
+      "filename": "assets/453_llr_horse_v4_7.png",
+      "mime": "image/png",
+      "sizeBytes": 2724
+    },
+    {
+      "id": 454,
+      "placeholder": "__ASSET_454__",
+      "filename": "assets/454_llr_horse_v4_8.png",
+      "mime": "image/png",
+      "sizeBytes": 2702
+    },
+    {
+      "id": 455,
+      "placeholder": "__ASSET_455__",
+      "filename": "assets/455_llr_horse_v4_9.png",
+      "mime": "image/png",
+      "sizeBytes": 2668
+    },
+    {
+      "id": 456,
+      "placeholder": "__ASSET_456__",
+      "filename": "assets/456_llr_horse_v4_10.png",
+      "mime": "image/png",
+      "sizeBytes": 2693
+    },
+    {
+      "id": 457,
+      "placeholder": "__ASSET_457__",
+      "filename": "assets/457_llr_horse_v4_11.png",
+      "mime": "image/png",
+      "sizeBytes": 2697
+    },
+    {
+      "id": 458,
+      "placeholder": "__ASSET_458__",
+      "filename": "assets/458_llr_horse_v4_12.png",
+      "mime": "image/png",
+      "sizeBytes": 2674
+    },
+    {
+      "id": 459,
+      "placeholder": "__ASSET_459__",
+      "filename": "assets/459_llr_horse_v4_13.png",
+      "mime": "image/png",
+      "sizeBytes": 2627
+    },
+    {
+      "id": 460,
+      "placeholder": "__ASSET_460__",
+      "filename": "assets/460_stalchild_0.png",
+      "mime": "image/png",
+      "sizeBytes": 3409
+    },
+    {
+      "id": 461,
+      "placeholder": "__ASSET_461__",
+      "filename": "assets/461_stalchild_1.png",
+      "mime": "image/png",
+      "sizeBytes": 3414
+    },
+    {
+      "id": 462,
+      "placeholder": "__ASSET_462__",
+      "filename": "assets/462_stalchild_2.png",
+      "mime": "image/png",
+      "sizeBytes": 3366
+    },
+    {
+      "id": 463,
+      "placeholder": "__ASSET_463__",
+      "filename": "assets/463_stalchild_3.png",
+      "mime": "image/png",
+      "sizeBytes": 3329
+    },
+    {
+      "id": 464,
+      "placeholder": "__ASSET_464__",
+      "filename": "assets/464_stalchild_4.png",
+      "mime": "image/png",
+      "sizeBytes": 3360
+    },
+    {
+      "id": 465,
+      "placeholder": "__ASSET_465__",
+      "filename": "assets/465_stalchild_5.png",
+      "mime": "image/png",
+      "sizeBytes": 3324
+    },
+    {
+      "id": 466,
+      "placeholder": "__ASSET_466__",
+      "filename": "assets/466_stalchild_6.png",
+      "mime": "image/png",
+      "sizeBytes": 3370
+    },
+    {
+      "id": 467,
+      "placeholder": "__ASSET_467__",
+      "filename": "assets/467_stalchild_7.png",
+      "mime": "image/png",
+      "sizeBytes": 3173
+    },
+    {
+      "id": 468,
+      "placeholder": "__ASSET_468__",
+      "filename": "assets/468_stalchild_8.png",
+      "mime": "image/png",
+      "sizeBytes": 3456
+    },
+    {
+      "id": 469,
+      "placeholder": "__ASSET_469__",
+      "filename": "assets/469_stalchild_9.png",
+      "mime": "image/png",
+      "sizeBytes": 3282
+    },
+    {
+      "id": 470,
+      "placeholder": "__ASSET_470__",
+      "filename": "assets/470_stalchild_10.png",
+      "mime": "image/png",
+      "sizeBytes": 3340
+    },
+    {
+      "id": 471,
+      "placeholder": "__ASSET_471__",
+      "filename": "assets/471_stalchild_11.png",
+      "mime": "image/png",
+      "sizeBytes": 3271
+    },
+    {
+      "id": 472,
+      "placeholder": "__ASSET_472__",
+      "filename": "assets/472_stalchild_12.png",
+      "mime": "image/png",
+      "sizeBytes": 3251
+    },
+    {
+      "id": 473,
+      "placeholder": "__ASSET_473__",
+      "filename": "assets/473_stalchild_13.png",
+      "mime": "image/png",
+      "sizeBytes": 3280
+    },
+    {
+      "id": 474,
+      "placeholder": "__ASSET_474__",
+      "filename": "assets/474_stalchild_14.png",
+      "mime": "image/png",
+      "sizeBytes": 3234
+    },
+    {
+      "id": 475,
+      "placeholder": "__ASSET_475__",
+      "filename": "assets/475_stalchild_15.png",
+      "mime": "image/png",
+      "sizeBytes": 3185
+    },
+    {
+      "id": 476,
+      "placeholder": "__ASSET_476__",
+      "filename": "assets/476_web_var_1.png",
+      "mime": "image/png",
+      "sizeBytes": 4284
+    },
+    {
+      "id": 477,
+      "placeholder": "__ASSET_477__",
+      "filename": "assets/477_web_var_1_r.png",
+      "mime": "image/png",
+      "sizeBytes": 4284
+    },
+    {
+      "id": 478,
+      "placeholder": "__ASSET_478__",
+      "filename": "assets/478_web_var_2.png",
+      "mime": "image/png",
+      "sizeBytes": 4629
+    },
+    {
+      "id": 479,
+      "placeholder": "__ASSET_479__",
+      "filename": "assets/479_web_var_3.png",
+      "mime": "image/png",
+      "sizeBytes": 6677
+    },
+    {
+      "id": 480,
+      "placeholder": "__ASSET_480__",
+      "filename": "assets/480_web_var_4.png",
+      "mime": "image/png",
+      "sizeBytes": 4600
+    },
+    {
+      "id": 481,
+      "placeholder": "__ASSET_481__",
+      "filename": "assets/481_web_var_4_r.png",
+      "mime": "image/png",
+      "sizeBytes": 4649
+    },
+    {
+      "id": 482,
+      "placeholder": "__ASSET_482__",
+      "filename": "assets/482_web_var_5.png",
+      "mime": "image/png",
+      "sizeBytes": 3389
+    },
+    {
+      "id": 483,
+      "placeholder": "__ASSET_483__",
+      "filename": "assets/483_llr_barn.png",
+      "mime": "image/png",
+      "sizeBytes": 26647
+    },
+    {
+      "id": 484,
+      "placeholder": "__ASSET_484__",
+      "filename": "assets/484_llr_milk_shed.png",
+      "mime": "image/png",
+      "sizeBytes": 10879
+    },
+    {
+      "id": 485,
+      "placeholder": "__ASSET_485__",
+      "filename": "assets/485_llr_windmill.png",
+      "mime": "image/png",
+      "sizeBytes": 32947
+    },
+    {
+      "id": 486,
+      "placeholder": "__ASSET_486__",
+      "filename": "assets/486_llr_signpost.png",
+      "mime": "image/png",
+      "sizeBytes": 3653
+    },
+    {
+      "id": 487,
+      "placeholder": "__ASSET_487__",
+      "filename": "assets/487_llr_hay_single.png",
+      "mime": "image/png",
+      "sizeBytes": 3543
+    },
+    {
+      "id": 488,
+      "placeholder": "__ASSET_488__",
+      "filename": "assets/488_llr_hay_stack.png",
+      "mime": "image/png",
+      "sizeBytes": 7058
+    },
+    {
+      "id": 489,
+      "placeholder": "__ASSET_489__",
+      "filename": "assets/489_llr_milk_crate.png",
+      "mime": "image/png",
+      "sizeBytes": 3421
+    },
+    {
+      "id": 490,
+      "placeholder": "__ASSET_490__",
+      "filename": "assets/490_llr_wheelbarrow.png",
+      "mime": "image/png",
+      "sizeBytes": 3907
+    },
+    {
+      "id": 491,
+      "placeholder": "__ASSET_491__",
+      "filename": "assets/491_llr_water_trough.png",
+      "mime": "image/png",
+      "sizeBytes": 3771
+    },
+    {
+      "id": 492,
+      "placeholder": "__ASSET_492__",
+      "filename": "assets/492_llr_barrel.png",
+      "mime": "image/png",
+      "sizeBytes": 3423
+    },
+    {
+      "id": 493,
+      "placeholder": "__ASSET_493__",
+      "filename": "assets/493_hf_wheat.png",
+      "mime": "image/png",
+      "sizeBytes": 4134
+    },
+    {
+      "id": 494,
+      "placeholder": "__ASSET_494__",
+      "filename": "assets/494_hf_flowers.png",
+      "mime": "image/png",
+      "sizeBytes": 5117
+    },
+    {
+      "id": 495,
+      "placeholder": "__ASSET_495__",
+      "filename": "assets/495_hf_thorn.png",
+      "mime": "image/png",
+      "sizeBytes": 6070
+    },
+    {
+      "id": 496,
+      "placeholder": "__ASSET_496__",
+      "filename": "assets/496_hf_rock.png",
+      "mime": "image/png",
+      "sizeBytes": 5382
+    },
+    {
+      "id": 497,
+      "placeholder": "__ASSET_497__",
+      "filename": "assets/497_hf_monolith.png",
+      "mime": "image/png",
+      "sizeBytes": 5843
+    },
+    {
+      "id": 498,
+      "placeholder": "__ASSET_498__",
+      "filename": "assets/498_hf_sign_death.png",
+      "mime": "image/png",
+      "sizeBytes": 4056
+    },
+    {
+      "id": 499,
+      "placeholder": "__ASSET_499__",
+      "filename": "assets/499_hf_sign_zora.png",
+      "mime": "image/png",
+      "sizeBytes": 3991
+    },
+    {
+      "id": 500,
+      "placeholder": "__ASSET_500__",
+      "filename": "assets/500_hf_sign_gerudo.png",
+      "mime": "image/png",
+      "sizeBytes": 4184
+    },
+    {
+      "id": 501,
+      "placeholder": "__ASSET_501__",
+      "filename": "assets/501_hfn_flowers.png",
+      "mime": "image/png",
+      "sizeBytes": 4263
+    },
+    {
+      "id": 502,
+      "placeholder": "__ASSET_502__",
+      "filename": "assets/502_hfn_pillar.png",
+      "mime": "image/png",
+      "sizeBytes": 7014
+    },
+    {
+      "id": 503,
+      "placeholder": "__ASSET_503__",
+      "filename": "assets/503_hfn_metal_fence.png",
+      "mime": "image/png",
+      "sizeBytes": 5532
+    },
+    {
+      "id": 504,
+      "placeholder": "__ASSET_504__",
+      "filename": "assets/504_hfn_thorn.png",
+      "mime": "image/png",
+      "sizeBytes": 5042
+    },
+    {
+      "id": 505,
+      "placeholder": "__ASSET_505__",
+      "filename": "assets/505_hfn_rock.png",
+      "mime": "image/png",
+      "sizeBytes": 5545
+    },
+    {
+      "id": 506,
+      "placeholder": "__ASSET_506__",
+      "filename": "assets/506_hfn_archway.png",
+      "mime": "image/png",
+      "sizeBytes": 18439
+    },
+    {
+      "id": 507,
+      "placeholder": "__ASSET_507__",
+      "filename": "assets/507_hfn_gossip_stone.png",
+      "mime": "image/png",
+      "sizeBytes": 4805
+    },
+    {
+      "id": 508,
+      "placeholder": "__ASSET_508__",
+      "filename": "assets/508_hfn_shield_sword.png",
+      "mime": "image/png",
+      "sizeBytes": 4899
+    },
+    {
+      "id": 509,
+      "placeholder": "__ASSET_509__",
+      "filename": "assets/509_hfn_skull.png",
+      "mime": "image/png",
+      "sizeBytes": 1307
+    },
+    {
+      "id": 510,
+      "placeholder": "__ASSET_510__",
+      "filename": "assets/510_hfn_lamp_left.png",
+      "mime": "image/png",
+      "sizeBytes": 6077
+    },
+    {
+      "id": 511,
+      "placeholder": "__ASSET_511__",
+      "filename": "assets/511_hfn_lamp_right.png",
+      "mime": "image/png",
+      "sizeBytes": 5976
+    },
+    {
+      "id": 512,
+      "placeholder": "__ASSET_512__",
+      "filename": "assets/512_chuchu_green_0.png",
+      "mime": "image/png",
+      "sizeBytes": 1281
+    },
+    {
+      "id": 513,
+      "placeholder": "__ASSET_513__",
+      "filename": "assets/513_chuchu_green_1.png",
+      "mime": "image/png",
+      "sizeBytes": 1281
+    },
+    {
+      "id": 514,
+      "placeholder": "__ASSET_514__",
+      "filename": "assets/514_chuchu_green_2.png",
+      "mime": "image/png",
+      "sizeBytes": 1223
+    },
+    {
+      "id": 515,
+      "placeholder": "__ASSET_515__",
+      "filename": "assets/515_chuchu_green_3.png",
+      "mime": "image/png",
+      "sizeBytes": 1314
+    },
+    {
+      "id": 516,
+      "placeholder": "__ASSET_516__",
+      "filename": "assets/516_chuchu_green_4.png",
+      "mime": "image/png",
+      "sizeBytes": 1190
+    },
+    {
+      "id": 517,
+      "placeholder": "__ASSET_517__",
+      "filename": "assets/517_chuchu_green_5.png",
+      "mime": "image/png",
+      "sizeBytes": 1208
+    },
+    {
+      "id": 518,
+      "placeholder": "__ASSET_518__",
+      "filename": "assets/518_chuchu_green_6.png",
+      "mime": "image/png",
+      "sizeBytes": 1252
+    },
+    {
+      "id": 519,
+      "placeholder": "__ASSET_519__",
+      "filename": "assets/519_chuchu_green_7.png",
+      "mime": "image/png",
+      "sizeBytes": 1252
+    },
+    {
+      "id": 520,
+      "placeholder": "__ASSET_520__",
+      "filename": "assets/520_chuchu_green_8.png",
+      "mime": "image/png",
+      "sizeBytes": 1220
+    },
+    {
+      "id": 521,
+      "placeholder": "__ASSET_521__",
+      "filename": "assets/521_chuchu_green_9.png",
+      "mime": "image/png",
+      "sizeBytes": 1153
+    },
+    {
+      "id": 522,
+      "placeholder": "__ASSET_522__",
+      "filename": "assets/522_chuchu_red_0.png",
+      "mime": "image/png",
+      "sizeBytes": 1263
+    },
+    {
+      "id": 523,
+      "placeholder": "__ASSET_523__",
+      "filename": "assets/523_chuchu_red_1.png",
+      "mime": "image/png",
+      "sizeBytes": 1244
+    },
+    {
+      "id": 524,
+      "placeholder": "__ASSET_524__",
+      "filename": "assets/524_chuchu_red_2.png",
+      "mime": "image/png",
+      "sizeBytes": 1198
+    },
+    {
+      "id": 525,
+      "placeholder": "__ASSET_525__",
+      "filename": "assets/525_chuchu_red_3.png",
+      "mime": "image/png",
+      "sizeBytes": 1268
+    },
+    {
+      "id": 526,
+      "placeholder": "__ASSET_526__",
+      "filename": "assets/526_chuchu_red_4.png",
+      "mime": "image/png",
+      "sizeBytes": 1181
+    },
+    {
+      "id": 527,
+      "placeholder": "__ASSET_527__",
+      "filename": "assets/527_chuchu_red_5.png",
+      "mime": "image/png",
+      "sizeBytes": 1188
+    },
+    {
+      "id": 528,
+      "placeholder": "__ASSET_528__",
+      "filename": "assets/528_chuchu_red_6.png",
+      "mime": "image/png",
+      "sizeBytes": 1222
+    },
+    {
+      "id": 529,
+      "placeholder": "__ASSET_529__",
+      "filename": "assets/529_chuchu_red_7.png",
+      "mime": "image/png",
+      "sizeBytes": 1222
+    },
+    {
+      "id": 530,
+      "placeholder": "__ASSET_530__",
+      "filename": "assets/530_chuchu_red_8.png",
+      "mime": "image/png",
+      "sizeBytes": 1211
+    },
+    {
+      "id": 531,
+      "placeholder": "__ASSET_531__",
+      "filename": "assets/531_chuchu_red_9.png",
+      "mime": "image/png",
+      "sizeBytes": 1124
+    },
+    {
+      "id": 532,
+      "placeholder": "__ASSET_532__",
+      "filename": "assets/532_cucco_0.png",
+      "mime": "image/png",
+      "sizeBytes": 5995
+    },
+    {
+      "id": 533,
+      "placeholder": "__ASSET_533__",
+      "filename": "assets/533_cucco_1.png",
+      "mime": "image/png",
+      "sizeBytes": 5961
+    },
+    {
+      "id": 534,
+      "placeholder": "__ASSET_534__",
+      "filename": "assets/534_cucco_2.png",
+      "mime": "image/png",
+      "sizeBytes": 5640
+    },
+    {
+      "id": 535,
+      "placeholder": "__ASSET_535__",
+      "filename": "assets/535_cucco_3.png",
+      "mime": "image/png",
+      "sizeBytes": 5543
+    },
+    {
+      "id": 536,
+      "placeholder": "__ASSET_536__",
+      "filename": "assets/536_cucco_4.png",
+      "mime": "image/png",
+      "sizeBytes": 5167
+    },
+    {
+      "id": 537,
+      "placeholder": "__ASSET_537__",
+      "filename": "assets/537_cucco_5.png",
+      "mime": "image/png",
+      "sizeBytes": 4986
+    },
+    {
+      "id": 538,
+      "placeholder": "__ASSET_538__",
+      "filename": "assets/538_cucco_6.png",
+      "mime": "image/png",
+      "sizeBytes": 5648
+    },
+    {
+      "id": 539,
+      "placeholder": "__ASSET_539__",
+      "filename": "assets/539_cucco_7.png",
+      "mime": "image/png",
+      "sizeBytes": 5682
+    },
+    {
+      "id": 540,
+      "placeholder": "__ASSET_540__",
+      "filename": "assets/540_cucco_8.png",
+      "mime": "image/png",
+      "sizeBytes": 5895
+    },
+    {
+      "id": 541,
+      "placeholder": "__ASSET_541__",
+      "filename": "assets/541_cucco_9.png",
+      "mime": "image/png",
+      "sizeBytes": 5852
+    },
+    {
+      "id": 542,
+      "placeholder": "__ASSET_542__",
+      "filename": "assets/542_hf_bunny_0.png",
+      "mime": "image/png",
+      "sizeBytes": 1578
+    },
+    {
+      "id": 543,
+      "placeholder": "__ASSET_543__",
+      "filename": "assets/543_hf_bunny_1.png",
+      "mime": "image/png",
+      "sizeBytes": 1594
+    },
+    {
+      "id": 544,
+      "placeholder": "__ASSET_544__",
+      "filename": "assets/544_hf_bunny_2.png",
+      "mime": "image/png",
+      "sizeBytes": 2188
+    },
+    {
+      "id": 545,
+      "placeholder": "__ASSET_545__",
+      "filename": "assets/545_hf_bunny_3.png",
+      "mime": "image/png",
+      "sizeBytes": 1722
+    },
+    {
+      "id": 546,
+      "placeholder": "__ASSET_546__",
+      "filename": "assets/546_hf_bunny_4.png",
+      "mime": "image/png",
+      "sizeBytes": 1973
+    },
+    {
+      "id": 547,
+      "placeholder": "__ASSET_547__",
+      "filename": "assets/547_hf_bunny_5.png",
+      "mime": "image/png",
+      "sizeBytes": 1658
+    },
+    {
+      "id": 548,
+      "placeholder": "__ASSET_548__",
+      "filename": "assets/548_hf_bird_0.png",
+      "mime": "image/png",
+      "sizeBytes": 1300
+    },
+    {
+      "id": 549,
+      "placeholder": "__ASSET_549__",
+      "filename": "assets/549_hf_bird_1.png",
+      "mime": "image/png",
+      "sizeBytes": 1699
+    },
+    {
+      "id": 550,
+      "placeholder": "__ASSET_550__",
+      "filename": "assets/550_hf_bird_2.png",
+      "mime": "image/png",
+      "sizeBytes": 1536
+    },
+    {
+      "id": 551,
+      "placeholder": "__ASSET_551__",
+      "filename": "assets/551_hf_bird_3.png",
+      "mime": "image/png",
+      "sizeBytes": 1178
+    },
+    {
+      "id": 552,
+      "placeholder": "__ASSET_552__",
+      "filename": "assets/552_hf_bird_4.png",
+      "mime": "image/png",
+      "sizeBytes": 1341
+    },
+    {
+      "id": 553,
+      "placeholder": "__ASSET_553__",
+      "filename": "assets/553_hf_bird_5.png",
+      "mime": "image/png",
+      "sizeBytes": 1339
+    },
+    {
+      "id": 554,
+      "placeholder": "__ASSET_554__",
+      "filename": "assets/554_hf_frog_0.png",
+      "mime": "image/png",
+      "sizeBytes": 1551
+    },
+    {
+      "id": 555,
+      "placeholder": "__ASSET_555__",
+      "filename": "assets/555_hf_frog_1.png",
+      "mime": "image/png",
+      "sizeBytes": 1514
+    },
+    {
+      "id": 556,
+      "placeholder": "__ASSET_556__",
+      "filename": "assets/556_hf_frog_2.png",
+      "mime": "image/png",
+      "sizeBytes": 1779
+    },
+    {
+      "id": 557,
+      "placeholder": "__ASSET_557__",
+      "filename": "assets/557_hf_frog_3.png",
+      "mime": "image/png",
+      "sizeBytes": 1546
+    },
+    {
+      "id": 558,
+      "placeholder": "__ASSET_558__",
+      "filename": "assets/558_hf_frog_4.png",
+      "mime": "image/png",
+      "sizeBytes": 1450
+    },
+    {
+      "id": 559,
+      "placeholder": "__ASSET_559__",
+      "filename": "assets/559_hf_frog_5.png",
+      "mime": "image/png",
+      "sizeBytes": 1843
+    },
+    {
+      "id": 560,
+      "placeholder": "__ASSET_560__",
+      "filename": "assets/560_hf_butterfly_1.png",
+      "mime": "image/png",
+      "sizeBytes": 1080
+    },
+    {
+      "id": 561,
+      "placeholder": "__ASSET_561__",
+      "filename": "assets/561_hf_butterfly_2.png",
+      "mime": "image/png",
+      "sizeBytes": 1106
+    },
+    {
+      "id": 562,
+      "placeholder": "__ASSET_562__",
+      "filename": "assets/562_hf_butterfly_3.png",
+      "mime": "image/png",
+      "sizeBytes": 1337
+    },
+    {
+      "id": 563,
+      "placeholder": "__ASSET_563__",
+      "filename": "assets/563_hf_butterfly_4.png",
+      "mime": "image/png",
+      "sizeBytes": 1367
+    },
+    {
+      "id": 564,
+      "placeholder": "__ASSET_564__",
+      "filename": "assets/564_hf_butterfly_5.png",
+      "mime": "image/png",
+      "sizeBytes": 1032
+    },
+    {
+      "id": 565,
+      "placeholder": "__ASSET_565__",
+      "filename": "assets/565_hfn_stalchild_0.png",
+      "mime": "image/png",
+      "sizeBytes": 3958
+    },
+    {
+      "id": 566,
+      "placeholder": "__ASSET_566__",
+      "filename": "assets/566_hfn_stalchild_1.png",
+      "mime": "image/png",
+      "sizeBytes": 3636
+    },
+    {
+      "id": 567,
+      "placeholder": "__ASSET_567__",
+      "filename": "assets/567_hfn_stalchild_2.png",
+      "mime": "image/png",
+      "sizeBytes": 4008
+    },
+    {
+      "id": 568,
+      "placeholder": "__ASSET_568__",
+      "filename": "assets/568_hfn_stalchild_3.png",
+      "mime": "image/png",
+      "sizeBytes": 3982
+    },
+    {
+      "id": 569,
+      "placeholder": "__ASSET_569__",
+      "filename": "assets/569_hfn_stalchild_4.png",
+      "mime": "image/png",
+      "sizeBytes": 3644
+    },
+    {
+      "id": 570,
+      "placeholder": "__ASSET_570__",
+      "filename": "assets/570_gv_boulder_0.png",
+      "mime": "image/png",
+      "sizeBytes": 19197
+    },
+    {
+      "id": 571,
+      "placeholder": "__ASSET_571__",
+      "filename": "assets/571_gv_boulder_1.png",
+      "mime": "image/png",
+      "sizeBytes": 18843
+    },
+    {
+      "id": 572,
+      "placeholder": "__ASSET_572__",
+      "filename": "assets/572_gv_boulder_2.png",
+      "mime": "image/png",
+      "sizeBytes": 19008
+    },
+    {
+      "id": 573,
+      "placeholder": "__ASSET_573__",
+      "filename": "assets/573_gv_boulder_3.png",
+      "mime": "image/png",
+      "sizeBytes": 18692
+    },
+    {
+      "id": 574,
+      "placeholder": "__ASSET_574__",
+      "filename": "assets/574_gv_boulder_4.png",
+      "mime": "image/png",
+      "sizeBytes": 18372
+    },
+    {
+      "id": 575,
+      "placeholder": "__ASSET_575__",
+      "filename": "assets/575_gv_boulder_5.png",
+      "mime": "image/png",
+      "sizeBytes": 18216
+    },
+    {
+      "id": 576,
+      "placeholder": "__ASSET_576__",
+      "filename": "assets/576_gv_boulder_6.png",
+      "mime": "image/png",
+      "sizeBytes": 17805
+    },
+    {
+      "id": 577,
+      "placeholder": "__ASSET_577__",
+      "filename": "assets/577_gv_boulder_7.png",
+      "mime": "image/png",
+      "sizeBytes": 17968
+    },
+    {
+      "id": 578,
+      "placeholder": "__ASSET_578__",
+      "filename": "assets/578_gv_boulder_8.png",
+      "mime": "image/png",
+      "sizeBytes": 17751
+    },
+    {
+      "id": 579,
+      "placeholder": "__ASSET_579__",
+      "filename": "assets/579_gv_boulder_9.png",
+      "mime": "image/png",
+      "sizeBytes": 17872
+    },
+    {
+      "id": 580,
+      "placeholder": "__ASSET_580__",
+      "filename": "assets/580_gv_bombflower_0.png",
+      "mime": "image/png",
+      "sizeBytes": 8610
+    },
+    {
+      "id": 581,
+      "placeholder": "__ASSET_581__",
+      "filename": "assets/581_gv_bombflower_1.png",
+      "mime": "image/png",
+      "sizeBytes": 9156
+    },
+    {
+      "id": 582,
+      "placeholder": "__ASSET_582__",
+      "filename": "assets/582_gv_bombflower_2.png",
+      "mime": "image/png",
+      "sizeBytes": 9391
+    },
+    {
+      "id": 583,
+      "placeholder": "__ASSET_583__",
+      "filename": "assets/583_gv_bombflower_3.png",
+      "mime": "image/png",
+      "sizeBytes": 9826
+    },
+    {
+      "id": 584,
+      "placeholder": "__ASSET_584__",
+      "filename": "assets/584_gv_bombflower_4.png",
+      "mime": "image/png",
+      "sizeBytes": 10194
+    },
+    {
+      "id": 585,
+      "placeholder": "__ASSET_585__",
+      "filename": "assets/585_gv_bombflower_5.png",
+      "mime": "image/png",
+      "sizeBytes": 10678
+    },
+    {
+      "id": 586,
+      "placeholder": "__ASSET_586__",
+      "filename": "assets/586_gv_bombflower_6.png",
+      "mime": "image/png",
+      "sizeBytes": 11705
+    },
+    {
+      "id": 587,
+      "placeholder": "__ASSET_587__",
+      "filename": "assets/587_gv_bombflower_7.png",
+      "mime": "image/png",
+      "sizeBytes": 12662
+    },
+    {
+      "id": 588,
+      "placeholder": "__ASSET_588__",
+      "filename": "assets/588_gv_bombflower_8.png",
+      "mime": "image/png",
+      "sizeBytes": 13991
+    },
+    {
+      "id": 589,
+      "placeholder": "__ASSET_589__",
+      "filename": "assets/589_gv_bombflower_9.png",
+      "mime": "image/png",
+      "sizeBytes": 16783
+    },
+    {
+      "id": 590,
+      "placeholder": "__ASSET_590__",
+      "filename": "assets/590_gv_dodongo_0.png",
+      "mime": "image/png",
+      "sizeBytes": 13757
+    },
+    {
+      "id": 591,
+      "placeholder": "__ASSET_591__",
+      "filename": "assets/591_gv_dodongo_1.png",
+      "mime": "image/png",
+      "sizeBytes": 13641
+    },
+    {
+      "id": 592,
+      "placeholder": "__ASSET_592__",
+      "filename": "assets/592_gv_dodongo_2.png",
+      "mime": "image/png",
+      "sizeBytes": 13410
+    },
+    {
+      "id": 593,
+      "placeholder": "__ASSET_593__",
+      "filename": "assets/593_gv_dodongo_3.png",
+      "mime": "image/png",
+      "sizeBytes": 13401
+    },
+    {
+      "id": 594,
+      "placeholder": "__ASSET_594__",
+      "filename": "assets/594_gv_dodongo_4.png",
+      "mime": "image/png",
+      "sizeBytes": 13744
+    },
+    {
+      "id": 595,
+      "placeholder": "__ASSET_595__",
+      "filename": "assets/595_gv_dodongo_5.png",
+      "mime": "image/png",
+      "sizeBytes": 13490
+    },
+    {
+      "id": 596,
+      "placeholder": "__ASSET_596__",
+      "filename": "assets/596_gv_dodongo_6.png",
+      "mime": "image/png",
+      "sizeBytes": 13890
+    },
+    {
+      "id": 597,
+      "placeholder": "__ASSET_597__",
+      "filename": "assets/597_gv_dodongo_7.png",
+      "mime": "image/png",
+      "sizeBytes": 14448
+    },
+    {
+      "id": 598,
+      "placeholder": "__ASSET_598__",
+      "filename": "assets/598_gv_dodongo_8.png",
+      "mime": "image/png",
+      "sizeBytes": 14453
+    },
+    {
+      "id": 599,
+      "placeholder": "__ASSET_599__",
+      "filename": "assets/599_gv_dodongo_9.png",
+      "mime": "image/png",
+      "sizeBytes": 13645
+    },
+    {
+      "id": 600,
+      "placeholder": "__ASSET_600__",
+      "filename": "assets/600_gv_steam_0.png",
+      "mime": "image/png",
+      "sizeBytes": 8004
+    },
+    {
+      "id": 601,
+      "placeholder": "__ASSET_601__",
+      "filename": "assets/601_gv_steam_1.png",
+      "mime": "image/png",
+      "sizeBytes": 8775
+    },
+    {
+      "id": 602,
+      "placeholder": "__ASSET_602__",
+      "filename": "assets/602_gv_steam_2.png",
+      "mime": "image/png",
+      "sizeBytes": 10704
+    },
+    {
+      "id": 603,
+      "placeholder": "__ASSET_603__",
+      "filename": "assets/603_gv_steam_3.png",
+      "mime": "image/png",
+      "sizeBytes": 13531
+    },
+    {
+      "id": 604,
+      "placeholder": "__ASSET_604__",
+      "filename": "assets/604_gv_steam_4.png",
+      "mime": "image/png",
+      "sizeBytes": 14462
+    },
+    {
+      "id": 605,
+      "placeholder": "__ASSET_605__",
+      "filename": "assets/605_gv_steam_5.png",
+      "mime": "image/png",
+      "sizeBytes": 15489
+    },
+    {
+      "id": 606,
+      "placeholder": "__ASSET_606__",
+      "filename": "assets/606_gv_steam_6.png",
+      "mime": "image/png",
+      "sizeBytes": 14319
+    },
+    {
+      "id": 607,
+      "placeholder": "__ASSET_607__",
+      "filename": "assets/607_gv_steam_7.png",
+      "mime": "image/png",
+      "sizeBytes": 14076
+    },
+    {
+      "id": 608,
+      "placeholder": "__ASSET_608__",
+      "filename": "assets/608_gv_steam_8.png",
+      "mime": "image/png",
+      "sizeBytes": 11772
+    },
+    {
+      "id": 609,
+      "placeholder": "__ASSET_609__",
+      "filename": "assets/609_gv_steam_9.png",
+      "mime": "image/png",
+      "sizeBytes": 8138
+    },
+    {
+      "id": 610,
+      "placeholder": "__ASSET_610__",
+      "filename": "assets/610_gv_tektite_0.png",
+      "mime": "image/png",
+      "sizeBytes": 11265
+    },
+    {
+      "id": 611,
+      "placeholder": "__ASSET_611__",
+      "filename": "assets/611_gv_tektite_1.png",
+      "mime": "image/png",
+      "sizeBytes": 10916
+    },
+    {
+      "id": 612,
+      "placeholder": "__ASSET_612__",
+      "filename": "assets/612_gv_tektite_2.png",
+      "mime": "image/png",
+      "sizeBytes": 11563
+    },
+    {
+      "id": 613,
+      "placeholder": "__ASSET_613__",
+      "filename": "assets/613_gv_tektite_3.png",
+      "mime": "image/png",
+      "sizeBytes": 10018
+    },
+    {
+      "id": 614,
+      "placeholder": "__ASSET_614__",
+      "filename": "assets/614_gv_tektite_4.png",
+      "mime": "image/png",
+      "sizeBytes": 8940
+    },
+    {
+      "id": 615,
+      "placeholder": "__ASSET_615__",
+      "filename": "assets/615_gv_tektite_5.png",
+      "mime": "image/png",
+      "sizeBytes": 9249
+    },
+    {
+      "id": 616,
+      "placeholder": "__ASSET_616__",
+      "filename": "assets/616_gv_tektite_6.png",
+      "mime": "image/png",
+      "sizeBytes": 10932
+    },
+    {
+      "id": 617,
+      "placeholder": "__ASSET_617__",
+      "filename": "assets/617_gv_tektite_7.png",
+      "mime": "image/png",
+      "sizeBytes": 10562
+    },
+    {
+      "id": 618,
+      "placeholder": "__ASSET_618__",
+      "filename": "assets/618_gv_tektite_8.png",
+      "mime": "image/png",
+      "sizeBytes": 10527
+    },
+    {
+      "id": 619,
+      "placeholder": "__ASSET_619__",
+      "filename": "assets/619_gv_tektite_9.png",
+      "mime": "image/png",
+      "sizeBytes": 11244
+    },
+    {
+      "id": 620,
+      "placeholder": "__ASSET_620__",
+      "filename": "assets/620_gv_goron_0.png",
+      "mime": "image/png",
+      "sizeBytes": 23765
+    },
+    {
+      "id": 621,
+      "placeholder": "__ASSET_621__",
+      "filename": "assets/621_gv_goron_1.png",
+      "mime": "image/png",
+      "sizeBytes": 22693
+    },
+    {
+      "id": 622,
+      "placeholder": "__ASSET_622__",
+      "filename": "assets/622_gv_goron_2.png",
+      "mime": "image/png",
+      "sizeBytes": 23092
+    },
+    {
+      "id": 623,
+      "placeholder": "__ASSET_623__",
+      "filename": "assets/623_gv_goron_3.png",
+      "mime": "image/png",
+      "sizeBytes": 23338
+    },
+    {
+      "id": 624,
+      "placeholder": "__ASSET_624__",
+      "filename": "assets/624_gv_goron_4.png",
+      "mime": "image/png",
+      "sizeBytes": 22136
+    },
+    {
+      "id": 625,
+      "placeholder": "__ASSET_625__",
+      "filename": "assets/625_gv_goron_5.png",
+      "mime": "image/png",
+      "sizeBytes": 22600
+    },
+    {
+      "id": 626,
+      "placeholder": "__ASSET_626__",
+      "filename": "assets/626_gv_goron_6.png",
+      "mime": "image/png",
+      "sizeBytes": 21682
+    },
+    {
+      "id": 627,
+      "placeholder": "__ASSET_627__",
+      "filename": "assets/627_gv_goron_7.png",
+      "mime": "image/png",
+      "sizeBytes": 21885
+    },
+    {
+      "id": 628,
+      "placeholder": "__ASSET_628__",
+      "filename": "assets/628_gv_goron_8.png",
+      "mime": "image/png",
+      "sizeBytes": 21682
+    },
+    {
+      "id": 629,
+      "placeholder": "__ASSET_629__",
+      "filename": "assets/629_gv_goron_9.png",
+      "mime": "image/png",
+      "sizeBytes": 21757
+    },
+    {
+      "id": 630,
+      "placeholder": "__ASSET_630__",
+      "filename": "assets/630_hfn_stalchild_5.png",
+      "mime": "image/png",
+      "sizeBytes": 3982
+    },
+    {
+      "id": 631,
+      "placeholder": "__ASSET_631__",
+      "filename": "assets/631_hyrule_prologue.jpg",
+      "mime": "image/jpeg",
+      "sizeBytes": 182717
+    },
+    {
+      "id": 632,
+      "placeholder": "__ASSET_632__",
+      "filename": "assets/632_hyrule.jpg",
+      "mime": "image/jpeg",
+      "sizeBytes": 158221
+    },
+    {
+      "id": 633,
+      "placeholder": "__ASSET_633__",
+      "filename": "assets/633_termina.jpg",
+      "mime": "image/jpeg",
+      "sizeBytes": 177332
+    },
+    {
+      "id": 634,
+      "placeholder": "__ASSET_634__",
+      "filename": "assets/634_link_head.png",
+      "mime": "image/png",
+      "sizeBytes": 2085
+    },
+    {
+      "id": 635,
+      "placeholder": "__ASSET_635__",
+      "filename": "assets/asset_635.png",
+      "mime": "image/png",
+      "sizeBytes": 538558
+    },
+    {
+      "id": 636,
+      "placeholder": "__ASSET_636__",
+      "filename": "assets/asset_636.jpg",
+      "mime": "image/jpeg",
+      "sizeBytes": 30963
+    },
+    {
+      "id": 637,
+      "placeholder": "__ASSET_637__",
+      "filename": "assets/asset_637.mp3",
+      "mime": "audio/mpeg",
+      "sizeBytes": 3171669
+    },
+    {
+      "id": 638,
+      "placeholder": "__ASSET_638__",
+      "filename": "assets/asset_638.mp3",
+      "mime": "audio/mpeg",
+      "sizeBytes": 1877685
+    },
+    {
+      "id": 639,
+      "placeholder": "__ASSET_639__",
+      "filename": "assets/asset_639.mp3",
+      "mime": "audio/mpeg",
+      "sizeBytes": 2821269
+    },
+    {
+      "id": 640,
+      "placeholder": "__ASSET_640__",
+      "filename": "assets/asset_640.mp3",
+      "mime": "audio/mpeg",
+      "sizeBytes": 101701
+    },
+    {
+      "id": 641,
+      "placeholder": "__ASSET_641__",
+      "filename": "assets/asset_641.mp3",
+      "mime": "audio/mpeg",
+      "sizeBytes": 30333
+    },
+    {
+      "id": 642,
+      "placeholder": "__ASSET_642__",
+      "filename": "assets/asset_642.webp",
+      "mime": "image/webp",
+      "sizeBytes": 82268
+    },
+    {
+      "id": 643,
+      "placeholder": "__ASSET_643__",
+      "filename": "assets/asset_643.png",
+      "mime": "image/png",
+      "sizeBytes": 18432
+    },
+    {
+      "id": 644,
+      "placeholder": "__ASSET_644__",
+      "filename": "assets/asset_644.png",
+      "mime": "image/png",
+      "sizeBytes": 4329
+    },
+    {
+      "id": 645,
+      "placeholder": "__ASSET_645__",
+      "filename": "assets/asset_645.webp",
+      "mime": "image/webp",
+      "sizeBytes": 204798
+    },
+    {
+      "id": 646,
+      "placeholder": "__ASSET_646__",
+      "filename": "assets/asset_646.png",
+      "mime": "image/png",
+      "sizeBytes": 21777
+    },
+    {
+      "id": 647,
+      "placeholder": "__ASSET_647__",
+      "filename": "assets/asset_647.png",
+      "mime": "image/png",
+      "sizeBytes": 8882
+    },
+    {
+      "id": 648,
+      "placeholder": "__ASSET_648__",
+      "filename": "assets/asset_648.webp",
+      "mime": "image/webp",
+      "sizeBytes": 43734
+    },
+    {
+      "id": 649,
+      "placeholder": "__ASSET_649__",
+      "filename": "assets/asset_649.png",
+      "mime": "image/png",
+      "sizeBytes": 24748
+    },
+    {
+      "id": 650,
+      "placeholder": "__ASSET_650__",
+      "filename": "assets/asset_650.png",
+      "mime": "image/png",
+      "sizeBytes": 14306
+    },
+    {
+      "id": 651,
+      "placeholder": "__ASSET_651__",
+      "filename": "assets/asset_651.webp",
+      "mime": "image/webp",
+      "sizeBytes": 116438
+    },
+    {
+      "id": 652,
+      "placeholder": "__ASSET_652__",
+      "filename": "assets/asset_652.png",
+      "mime": "image/png",
+      "sizeBytes": 2391
+    },
+    {
+      "id": 653,
+      "placeholder": "__ASSET_653__",
+      "filename": "assets/asset_653.png",
+      "mime": "image/png",
+      "sizeBytes": 9950
+    },
+    {
+      "id": 654,
+      "placeholder": "__ASSET_654__",
+      "filename": "assets/asset_654.webp",
+      "mime": "image/webp",
+      "sizeBytes": 50136
+    },
+    {
+      "id": 655,
+      "placeholder": "__ASSET_655__",
+      "filename": "assets/asset_655.png",
+      "mime": "image/png",
+      "sizeBytes": 27005
+    },
+    {
+      "id": 656,
+      "placeholder": "__ASSET_656__",
+      "filename": "assets/asset_656.png",
+      "mime": "image/png",
+      "sizeBytes": 6501
+    },
+    {
+      "id": 657,
+      "placeholder": "__ASSET_657__",
+      "filename": "assets/asset_657.webp",
+      "mime": "image/webp",
+      "sizeBytes": 49632
+    },
+    {
+      "id": 658,
+      "placeholder": "__ASSET_658__",
+      "filename": "assets/asset_658.png",
+      "mime": "image/png",
+      "sizeBytes": 24517
+    },
+    {
+      "id": 659,
+      "placeholder": "__ASSET_659__",
+      "filename": "assets/asset_659.png",
+      "mime": "image/png",
+      "sizeBytes": 11603
+    },
+    {
+      "id": 660,
+      "placeholder": "__ASSET_660__",
+      "filename": "assets/asset_660.webp",
+      "mime": "image/webp",
+      "sizeBytes": 53806
+    },
+    {
+      "id": 661,
+      "placeholder": "__ASSET_661__",
+      "filename": "assets/asset_661.png",
+      "mime": "image/png",
+      "sizeBytes": 39004
+    },
+    {
+      "id": 662,
+      "placeholder": "__ASSET_662__",
+      "filename": "assets/asset_662.png",
+      "mime": "image/png",
+      "sizeBytes": 4416
+    },
+    {
+      "id": 663,
+      "placeholder": "__ASSET_663__",
+      "filename": "assets/asset_663.webp",
+      "mime": "image/webp",
+      "sizeBytes": 202920
+    },
+    {
+      "id": 664,
+      "placeholder": "__ASSET_664__",
+      "filename": "assets/asset_664.png",
+      "mime": "image/png",
+      "sizeBytes": 35669
+    },
+    {
+      "id": 665,
+      "placeholder": "__ASSET_665__",
+      "filename": "assets/asset_665.png",
+      "mime": "image/png",
+      "sizeBytes": 8472
+    },
+    {
+      "id": 666,
+      "placeholder": "__ASSET_666__",
+      "filename": "assets/asset_666.webp",
+      "mime": "image/webp",
+      "sizeBytes": 49472
+    },
+    {
+      "id": 667,
+      "placeholder": "__ASSET_667__",
+      "filename": "assets/asset_667.png",
+      "mime": "image/png",
+      "sizeBytes": 25278
+    },
+    {
+      "id": 668,
+      "placeholder": "__ASSET_668__",
+      "filename": "assets/asset_668.png",
+      "mime": "image/png",
+      "sizeBytes": 5827
+    },
+    {
+      "id": 669,
+      "placeholder": "__ASSET_669__",
+      "filename": "assets/asset_669.webp",
+      "mime": "image/webp",
+      "sizeBytes": 92952
+    },
+    {
+      "id": 670,
+      "placeholder": "__ASSET_670__",
+      "filename": "assets/asset_670.png",
+      "mime": "image/png",
+      "sizeBytes": 325591
+    },
+    {
+      "id": 671,
+      "placeholder": "__ASSET_671__",
+      "filename": "assets/asset_671.png",
+      "mime": "image/png",
+      "sizeBytes": 18338
+    },
+    {
+      "id": 672,
+      "placeholder": "__ASSET_672__",
+      "filename": "assets/asset_672.webp",
+      "mime": "image/webp",
+      "sizeBytes": 81448
+    },
+    {
+      "id": 673,
+      "placeholder": "__ASSET_673__",
+      "filename": "assets/asset_673.png",
+      "mime": "image/png",
+      "sizeBytes": 17806
+    },
+    {
+      "id": 674,
+      "placeholder": "__ASSET_674__",
+      "filename": "assets/asset_674.png",
+      "mime": "image/png",
+      "sizeBytes": 6860
+    },
+    {
+      "id": 675,
+      "placeholder": "__ASSET_675__",
+      "filename": "assets/asset_675.webp",
+      "mime": "image/webp",
+      "sizeBytes": 80610
+    },
+    {
+      "id": 676,
+      "placeholder": "__ASSET_676__",
+      "filename": "assets/asset_676.png",
+      "mime": "image/png",
+      "sizeBytes": 286301
+    },
+    {
+      "id": 677,
+      "placeholder": "__ASSET_677__",
+      "filename": "assets/asset_677.png",
+      "mime": "image/png",
+      "sizeBytes": 8319
+    },
+    {
+      "id": 678,
+      "placeholder": "__ASSET_678__",
+      "filename": "assets/asset_678.png",
+      "mime": "image/png",
+      "sizeBytes": 2341
+    },
+    {
+      "id": 679,
+      "placeholder": "__ASSET_679__",
+      "filename": "assets/asset_679.png",
+      "mime": "image/png",
+      "sizeBytes": 2136
+    },
+    {
+      "id": 680,
+      "placeholder": "__ASSET_680__",
+      "filename": "assets/asset_680.png",
+      "mime": "image/png",
+      "sizeBytes": 2177
+    },
+    {
+      "id": 681,
+      "placeholder": "__ASSET_681__",
+      "filename": "assets/asset_681.png",
+      "mime": "image/png",
+      "sizeBytes": 146927
+    },
+    {
+      "id": 682,
+      "placeholder": "__ASSET_682__",
+      "filename": "assets/asset_682.png",
+      "mime": "image/png",
+      "sizeBytes": 215398
+    },
+    {
+      "id": 683,
+      "placeholder": "__ASSET_683__",
+      "filename": "assets/asset_683.png",
+      "mime": "image/png",
+      "sizeBytes": 130622
+    },
+    {
+      "id": 684,
+      "placeholder": "__ASSET_684__",
+      "filename": "assets/asset_684.png",
+      "mime": "image/png",
+      "sizeBytes": 128506
+    },
+    {
+      "id": 685,
+      "placeholder": "__ASSET_685__",
+      "filename": "assets/asset_685.png",
+      "mime": "image/png",
+      "sizeBytes": 185507
+    },
+    {
+      "id": 686,
+      "placeholder": "__ASSET_686__",
+      "filename": "assets/asset_686.png",
+      "mime": "image/png",
+      "sizeBytes": 157508
+    }
+  ]
+}
